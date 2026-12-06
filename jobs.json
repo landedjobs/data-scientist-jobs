@@ -1,5 +1,86 @@
 [
   {
+    "dedupeKey": "job:29756c86-9fc2-47f1-86de-05de64f99614",
+    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
+    "company": "OpenAI",
+    "companyDomain": "openai.com",
+    "role": "Data Scientist, Experimentation Partnerships",
+    "applyUrl": "https://www.landed.jobs/jobs/29756c86-9fc2-47f1-86de-05de64f99614?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A29756c86-9fc2-47f1-86de-05de64f99614",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_science_analytics",
+    "level": "staff",
+    "skills": [
+      "causal inference",
+      "Python",
+      "Spark"
+    ],
+    "posted": "2026-12-04T22:39:17.430Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$852B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:404dde52-2ddc-4d43-9ce5-62ca116163de",
+    "companyId": "company_1d31bf6a79cd29a4f430f1ac8f490037",
+    "company": "Thumbtack",
+    "companyDomain": "thumbtack.com",
+    "role": "Sr. Data Scientist, Business Analytics",
+    "applyUrl": "https://www.landed.jobs/jobs/404dde52-2ddc-4d43-9ce5-62ca116163de?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A404dde52-2ddc-4d43-9ce5-62ca116163de",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [
+      "business performance analysis",
+      "revenue modeling",
+      "forecasting",
+      "AI",
+      "self-serve analytics"
+    ],
+    "posted": "2026-12-04T00:45:38.399Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Remote 200",
+      "$3.2B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:dffa8ee1-46c2-42e0-8338-a1ae0dae5e27",
+    "companyId": "company_1d31bf6a79cd29a4f430f1ac8f490037",
+    "company": "Thumbtack",
+    "companyDomain": "thumbtack.com",
+    "role": "Data Scientist II, Business Analytics",
+    "applyUrl": "https://www.landed.jobs/jobs/dffa8ee1-46c2-42e0-8338-a1ae0dae5e27?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Adffa8ee1-46c2-42e0-8338-a1ae0dae5e27",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_science_analytics",
+    "level": "mid",
+    "skills": [
+      "SQL"
+    ],
+    "posted": "2026-12-03T21:45:16.914Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Remote 200",
+      "$3.2B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:802abd74-2d44-40ec-8203-f21862c02f39",
     "companyId": "company_ff5ae2fb4ebddbaa9587bde5ffe3c443",
     "company": "Coinbase",
@@ -23,6 +104,33 @@
     "companyBadges": [
       "TrueUp Crypto 50",
       "$38.5B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:a848b555-2277-4be0-97af-1b829b4f91f0",
+    "companyId": "company_b764cc26c94b711e39ab200fbe1ac54f",
+    "company": "Nourish",
+    "companyDomain": "usenourish.com",
+    "role": "Lead Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/a848b555-2277-4be0-97af-1b829b4f91f0?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Aa848b555-2277-4be0-97af-1b829b4f91f0",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [
+      "causal inference",
+      "Python",
+      "SQL"
+    ],
+    "posted": "2026-12-03T15:13:31.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp E-Commerce 50",
+      "$1B valuation"
     ]
   },
   {
@@ -131,41 +239,11 @@
     ]
   },
   {
-    "dedupeKey": "job:fe7a7b4f-8663-487d-9692-e071cd9ee129",
-    "companyId": "company_c0a355cc8d2621a334755ae3c5519608",
-    "company": "rippleofficial",
-    "companyDomain": "ripple.com",
-    "role": "Staff Data Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/fe7a7b4f-8663-487d-9692-e071cd9ee129?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Afe7a7b4f-8663-487d-9692-e071cd9ee129",
-    "location": "San Francisco, CA · New York City, NY",
-    "locations": [
-      "San Francisco, CA",
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "staff",
-    "skills": [
-      "Python",
-      "SQL",
-      "Airflow",
-      "dBT",
-      "Databricks"
-    ],
-    "posted": "2026-12-01T21:13:05.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Crypto 50",
-      "$50B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:3a8295c2-f5a2-4c63-9530-1ec770017660",
     "companyId": "company_c0a355cc8d2621a334755ae3c5519608",
     "company": "rippleofficial",
     "companyDomain": "ripple.com",
-    "role": "Staff Data Scientist",
+    "role": "Senior Staff Data Scientist",
     "applyUrl": "https://www.landed.jobs/jobs/3a8295c2-f5a2-4c63-9530-1ec770017660?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A3a8295c2-f5a2-4c63-9530-1ec770017660",
     "location": "New York City, NY",
     "locations": [
@@ -360,32 +438,6 @@
     ]
   },
   {
-    "dedupeKey": "job:74b5e6cb-837a-41d9-a75e-21517b82c25c",
-    "companyId": "company_d07196d6edfe1d070e05253f4ac1c552",
-    "company": "Airwallex",
-    "companyDomain": "airwallex.com",
-    "role": "Staff Data Scientist, Growth Analytics",
-    "applyUrl": "https://www.landed.jobs/jobs/74b5e6cb-837a-41d9-a75e-21517b82c25c?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A74b5e6cb-837a-41d9-a75e-21517b82c25c",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "staff",
-    "skills": [
-      "Python",
-      "SQL"
-    ],
-    "posted": "2026-11-25T13:33:35.243Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp FinTech 50",
-      "$11B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:2cc709f6-aae5-49b9-84d0-76c34f63d242",
     "companyId": "company_d07196d6edfe1d070e05253f4ac1c552",
     "company": "Airwallex",
@@ -471,6 +523,29 @@
     "companyBadges": [
       "YC W24",
       "$5.5B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:9ab4f536-080c-43fe-b78d-8e00f9e0ad5d",
+    "companyId": "company_53193994ec9a9c6bb5c9f850d56b4cc5",
+    "company": "Airbnb",
+    "companyDomain": "airbnb.com",
+    "role": "Senior Staff Data Scientist - Community Engagement (Inference)",
+    "applyUrl": "https://www.landed.jobs/jobs/9ab4f536-080c-43fe-b78d-8e00f9e0ad5d?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A9ab4f536-080c-43fe-b78d-8e00f9e0ad5d",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "staff",
+    "skills": [],
+    "posted": "2026-11-22T20:17:01.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Marketplace 50",
+      "$89.9B valuation"
     ]
   },
   {
@@ -883,6 +958,31 @@
     ]
   },
   {
+    "dedupeKey": "job:82cddec1-e49b-4a51-b65e-6efa8665a714",
+    "companyId": "company_80fe7667c7bd24cb28fdb2205feb6442",
+    "company": "Circle",
+    "companyDomain": "circle.com",
+    "role": "Senior Data Scientist - Payments",
+    "applyUrl": "https://www.landed.jobs/jobs/82cddec1-e49b-4a51-b65e-6efa8665a714?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A82cddec1-e49b-4a51-b65e-6efa8665a714",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_science_analytics",
+    "level": "staff",
+    "skills": [
+      "product strategy"
+    ],
+    "posted": "2026-11-11T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Crypto 50",
+      "$15.6B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:2b125908-a18f-414b-b3e0-9f1e281535d1",
     "companyId": "company_1d31bf6a79cd29a4f430f1ac8f490037",
     "company": "Thumbtack",
@@ -907,36 +1007,6 @@
     "companyBadges": [
       "TrueUp Remote 200",
       "$3.2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:e8ebbc58-5b53-40e2-b9b3-95fb0353ea59",
-    "companyId": "company_f83ba09c9d8cd8e33af4c2365cda3aa9",
-    "company": "Rippling",
-    "companyDomain": "rippling.com",
-    "role": "Data Scientist, Strategic Finance",
-    "applyUrl": "https://www.landed.jobs/jobs/e8ebbc58-5b53-40e2-b9b3-95fb0353ea59?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Ae8ebbc58-5b53-40e2-b9b3-95fb0353ea59",
-    "location": "New York City, NY · San Francisco, CA",
-    "locations": [
-      "New York City, NY",
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "mid",
-    "skills": [
-      "Go",
-      "Python",
-      "SQL",
-      "dbt",
-      "Databricks"
-    ],
-    "posted": "2026-11-10T01:25:01.428Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "YC W17",
-      "$16.8B valuation"
     ]
   },
   {
@@ -991,97 +1061,96 @@
     ]
   },
   {
-    "dedupeKey": "job:b0ceb4a9-a8af-44a6-93c7-7833da3ad305",
-    "companyId": "company_e215e7f0632b5dcf7cfe0ddc13e85c35",
-    "company": "ŌURA",
-    "companyDomain": "ouraring.com",
-    "role": "Senior Data Scientist, Hardware Quality",
-    "applyUrl": "https://www.landed.jobs/jobs/b0ceb4a9-a8af-44a6-93c7-7833da3ad305?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Ab0ceb4a9-a8af-44a6-93c7-7833da3ad305",
-    "location": "🌐 Remote (US)",
+    "dedupeKey": "job:873981d6-24c7-47c0-9051-e0027d491676",
+    "companyId": "company_7179c7d5d3b27af7565b05dc11f577ac",
+    "company": "AbbVie",
+    "companyDomain": "abbvie.com",
+    "role": "Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/873981d6-24c7-47c0-9051-e0027d491676?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A873981d6-24c7-47c0-9051-e0027d491676",
+    "location": "Worcester, MA",
     "locations": [
-      "US"
+      "Worcester, MA"
     ],
-    "remote": "remote",
-    "region": "remote",
+    "remote": "",
+    "region": "us",
     "family": "data_science_analytics",
     "level": "senior",
     "skills": [
+      "Python",
       "SQL",
-      "Python",
-      "statistical modeling",
-      "machine learning",
-      "survival analysis",
-      "hazard modeling",
-      "accelerated-life testing",
-      "degradation modeling",
-      "warranty forecasting",
-      "experimentation"
+      "PowerBI"
     ],
-    "posted": "2026-11-05T03:52:28.000Z",
-    "companyTier": "A",
+    "posted": "2026-12-04T21:07:16.021Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Hardware 50",
-      "$11B valuation"
+      "Public"
     ]
   },
   {
-    "dedupeKey": "job:6d0e23cd-4234-4264-afb8-8885d4936178",
-    "companyId": "company_a3376e033b100e6187c12f26f1d7a32c",
-    "company": "Mercury",
-    "companyDomain": "mercury.com",
-    "role": "Staff Data Scientist - Credit and Lending ML",
-    "applyUrl": "https://www.landed.jobs/jobs/6d0e23cd-4234-4264-afb8-8885d4936178?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A6d0e23cd-4234-4264-afb8-8885d4936178",
-    "location": "🌐 Remote (Canada, US)",
+    "dedupeKey": "job:8191aa9c-fe23-4d6c-a3ce-b909f0116037",
+    "companyId": "company_dcda033adc01f12f35ba3c11ad07417d",
+    "company": "Peloton Interactive",
+    "companyDomain": "onepeloton.com",
+    "role": "Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/8191aa9c-fe23-4d6c-a3ce-b909f0116037?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A8191aa9c-fe23-4d6c-a3ce-b909f0116037",
+    "location": "New York City, NY",
     "locations": [
-      "New York City, NY",
-      "Canada"
+      "New York City, NY"
     ],
-    "remote": "remote",
-    "region": "remote",
+    "remote": "hybrid",
+    "region": "us",
     "family": "data_science_analytics",
-    "level": "staff",
-    "skills": [],
-    "posted": "2026-11-04T16:44:21.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp FinTech 50",
-      "$5.2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:9e35b247-883f-442e-b3ad-53645b1528e5",
-    "companyId": "company_a3376e033b100e6187c12f26f1d7a32c",
-    "company": "Mercury",
-    "companyDomain": "mercury.com",
-    "role": "Senior Data Scientist - Credit and Lending ML",
-    "applyUrl": "https://www.landed.jobs/jobs/9e35b247-883f-442e-b3ad-53645b1528e5?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A9e35b247-883f-442e-b3ad-53645b1528e5",
-    "location": "🌐 Remote (Canada, US)",
-    "locations": [
-      "New York City, NY",
-      "Canada"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_science_analytics",
-    "level": "senior",
+    "level": "mid",
     "skills": [
       "Python",
-      "modeling on bank transaction data"
+      "SQL",
+      "A/B testing",
+      "Tableau",
+      "Looker"
     ],
-    "posted": "2026-11-04T16:33:11.000Z",
-    "companyTier": "A",
+    "posted": "2026-12-04T18:37:02.000Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp FinTech 50",
-      "$5.2B valuation"
+      "$2.8B valuation",
+      "Public"
     ]
   },
   {
-    "dedupeKey": "job:d66a3cad-fdbd-401e-a6c0-ccb6ffbed286",
-    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
-    "company": "OpenAI",
-    "companyDomain": "openai.com",
-    "role": "Data Scientist, Analytics Enablement",
-    "applyUrl": "https://www.landed.jobs/jobs/d66a3cad-fdbd-401e-a6c0-ccb6ffbed286?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Ad66a3cad-fdbd-401e-a6c0-ccb6ffbed286",
+    "dedupeKey": "job:a992c56b-8a28-4715-a01b-eec75cc877c1",
+    "companyId": "company_0325f6f722ed979eed78aa97134ebca6",
+    "company": "Constellation Software",
+    "companyDomain": "csisoftware.com",
+    "role": "Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/a992c56b-8a28-4715-a01b-eec75cc877c1?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Aa992c56b-8a28-4715-a01b-eec75cc877c1",
+    "location": "Rochester, NY · Chicago, IL",
+    "locations": [
+      "Rochester, NY",
+      "Chicago, IL"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "mid",
+    "skills": [
+      "Python",
+      "SQL",
+      "Tableau",
+      "Power BI"
+    ],
+    "posted": "2026-12-04T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$45.4B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:2b5e0061-e3ef-4896-bb26-c3ef917d4a54",
+    "companyId": "company_7a2ccbb95a0adccd1504478e83cfe54d",
+    "company": "Strava",
+    "companyDomain": "strava.com",
+    "role": "Senior Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/2b5e0061-e3ef-4896-bb26-c3ef917d4a54?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A2b5e0061-e3ef-4896-bb26-c3ef917d4a54",
     "location": "San Francisco, CA",
     "locations": [
       "San Francisco, CA"
@@ -1089,16 +1158,59 @@
     "remote": "hybrid",
     "region": "us",
     "family": "data_science_analytics",
-    "level": "",
-    "skills": [
-      "SQL",
-      "analytical data-modeling"
-    ],
-    "posted": "2026-11-04T02:20:48.500Z",
-    "companyTier": "A",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-03T19:40:59.318Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Hot 200",
-      "$852B valuation"
+      "$2.2B valuation",
+      "Series F"
+    ]
+  },
+  {
+    "dedupeKey": "job:0647f3f4-0df3-477d-a8c3-eeaed0597011",
+    "companyId": "company_9a07434be71a9928b313a764639073c9",
+    "company": "Hewlett Packard Enterprise",
+    "companyDomain": "hpe.com",
+    "role": "Sr. Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/0647f3f4-0df3-477d-a8c3-eeaed0597011?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A0647f3f4-0df3-477d-a8c3-eeaed0597011",
+    "location": "Andover, MA · Spring, TX",
+    "locations": [
+      "Andover, MA",
+      "Spring, TX"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-03T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$74.2B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:1703fb19-e91b-4736-a8fb-bc846abaa524",
+    "companyId": "company_da51505795a3f650af3f7423264a3526",
+    "company": "Motorola Solutions",
+    "companyDomain": "motorolasolutions.com",
+    "role": "Data Scientist Intern (Summer 2027 Internship Program)",
+    "applyUrl": "https://www.landed.jobs/jobs/1703fb19-e91b-4736-a8fb-bc846abaa524?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A1703fb19-e91b-4736-a8fb-bc846abaa524",
+    "location": "Schaumburg, IL",
+    "locations": [
+      "Schaumburg, IL"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "intern",
+    "skills": [],
+    "posted": "2026-12-03T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
     ]
   },
   {
@@ -1121,6 +1233,35 @@
     "companyTier": "B",
     "companyBadges": [
       "$99.5B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:d4c5b14c-feaf-4a1b-87e0-227d38ab433c",
+    "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
+    "company": "Capital One",
+    "companyDomain": "capitalone.com",
+    "role": "Senior Associate, Data Scientist - Credit Risk Models and Data",
+    "applyUrl": "https://www.landed.jobs/jobs/d4c5b14c-feaf-4a1b-87e0-227d38ab433c?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Ad4c5b14c-feaf-4a1b-87e0-227d38ab433c",
+    "location": "Riverwoods, IL +2",
+    "locations": [
+      "Riverwoods, IL",
+      "McLean, VA",
+      "Richmond, VA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [
+      "AWS",
+      "Python",
+      "Scala",
+      "SQL"
+    ],
+    "posted": "2026-12-03T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
       "Public"
     ]
   },
@@ -1261,6 +1402,69 @@
     ]
   },
   {
+    "dedupeKey": "job:92b0b7e3-7a59-421f-bd7f-6427ca62f469",
+    "companyId": "company_7f10f78b0e70b7d8a5bef7944e100fa4",
+    "company": "Fractal Analytics",
+    "companyDomain": "fractal.ai",
+    "role": "Senior Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/92b0b7e3-7a59-421f-bd7f-6427ca62f469?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A92b0b7e3-7a59-421f-bd7f-6427ca62f469",
+    "location": "New York City, NY · New Jersey, NJ",
+    "locations": [
+      "New York City, NY",
+      "New Jersey, NJ"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "SQL",
+      "PySpark",
+      "Snowflake",
+      "AWS"
+    ],
+    "posted": "2026-12-02T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$1.5B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:a25d70b7-7984-49b8-a88b-2c01dbc88e0e",
+    "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
+    "company": "Capital One",
+    "companyDomain": "capitalone.com",
+    "role": "Principal Associate, Data Scientist - Recommendation & Personalization Systems",
+    "applyUrl": "https://www.landed.jobs/jobs/a25d70b7-7984-49b8-a88b-2c01dbc88e0e?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Aa25d70b7-7984-49b8-a88b-2c01dbc88e0e",
+    "location": "McLean, VA +2",
+    "locations": [
+      "McLean, VA",
+      "New York City, NY",
+      "San Jose, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "principal",
+    "skills": [
+      "Python",
+      "Scala",
+      "R",
+      "machine learning",
+      "SQL",
+      "AWS",
+      "open-source tools",
+      "cloud computing platforms"
+    ],
+    "posted": "2026-12-02T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:d4a91c4c-2760-4c5d-b427-5a0f7316a6e7",
     "companyId": "company_6b8510ec45e00d4e449f6fac0c6ec511",
     "company": "PayPal",
@@ -1286,6 +1490,42 @@
     "companyTier": "B",
     "companyBadges": [
       "$99.5B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:d780d5cf-a0e4-47f8-a00c-bffd33dfbecb",
+    "companyId": "company_e96861c5e5152ede64618a0e277d9c81",
+    "company": "Charles Schwab",
+    "companyDomain": "schwab.com",
+    "role": "Senior Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/d780d5cf-a0e4-47f8-a00c-bffd33dfbecb?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Ad780d5cf-a0e4-47f8-a00c-bffd33dfbecb",
+    "location": "Austin, TX +2",
+    "locations": [
+      "Austin, TX",
+      "Southlake, TX",
+      "Ann Arbor, MI"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [
+      "machine learning",
+      "generative AI",
+      "data science",
+      "advanced analytics",
+      "statistical modeling",
+      "predictive analytics",
+      "natural language processing",
+      "Large Language Model",
+      "Retrieval-Augmented Generation",
+      "MLOps",
+      "model governance"
+    ],
+    "posted": "2026-12-01T05:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
       "Public"
     ]
   },
@@ -1647,34 +1887,6 @@
     ]
   },
   {
-    "dedupeKey": "job:3cb21bcd-9169-40e8-98b4-4c6fd78bcb04",
-    "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
-    "company": "Capital One",
-    "companyDomain": "capitalone.com",
-    "role": "Senior Data Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/3cb21bcd-9169-40e8-98b4-4c6fd78bcb04?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A3cb21bcd-9169-40e8-98b4-4c6fd78bcb04",
-    "location": "McLean, VA · New York City, NY",
-    "locations": [
-      "McLean, VA",
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "AWS",
-      "Python",
-      "Scala",
-      "SQL"
-    ],
-    "posted": "2026-11-18T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:e3c62d8e-7754-47b1-85c3-e30f75bb50eb",
     "companyId": "company_75bfd51f25521a9f6db5e5e8b6b0fc4b",
     "company": "BAE Systems",
@@ -1733,35 +1945,6 @@
     ]
   },
   {
-    "dedupeKey": "job:f643d2c0-fab0-4994-8d43-a6b6829ffe80",
-    "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
-    "company": "Capital One",
-    "companyDomain": "capitalone.com",
-    "role": "Principal Data Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/f643d2c0-fab0-4994-8d43-a6b6829ffe80?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Af643d2c0-fab0-4994-8d43-a6b6829ffe80",
-    "location": "McLean, VA +2",
-    "locations": [
-      "McLean, VA",
-      "New York City, NY",
-      "San Jose, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "principal",
-    "skills": [
-      "AWS",
-      "Python",
-      "Scala",
-      "SQL"
-    ],
-    "posted": "2026-11-17T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:a2a02b96-e0a0-4bc3-9a31-ce4316a4a2da",
     "companyId": "company_0066d424c369cc03d95c3257235e004e",
     "company": "Chime",
@@ -1815,38 +1998,27 @@
     ]
   },
   {
-    "dedupeKey": "job:d780d5cf-a0e4-47f8-a00c-bffd33dfbecb",
-    "companyId": "company_e96861c5e5152ede64618a0e277d9c81",
-    "company": "Charles Schwab",
-    "companyDomain": "schwab.com",
-    "role": "Senior Data Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/d780d5cf-a0e4-47f8-a00c-bffd33dfbecb?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Ad780d5cf-a0e4-47f8-a00c-bffd33dfbecb",
-    "location": "Austin, TX +2",
+    "dedupeKey": "job:10419af3-86cf-4ac6-a714-a2dbaaeec15e",
+    "companyId": "company_7f10f78b0e70b7d8a5bef7944e100fa4",
+    "company": "Fractal Analytics",
+    "companyDomain": "fractal.ai",
+    "role": "Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/10419af3-86cf-4ac6-a714-a2dbaaeec15e?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A10419af3-86cf-4ac6-a714-a2dbaaeec15e",
+    "location": "New York City, NY",
     "locations": [
-      "Austin, TX",
-      "Southlake, TX",
-      "Ann Arbor, MI"
+      "New York City, NY"
     ],
     "remote": "",
     "region": "us",
     "family": "data_science_analytics",
     "level": "senior",
     "skills": [
-      "machine learning",
-      "generative AI",
-      "data science",
-      "advanced analytics",
-      "statistical modeling",
-      "predictive analytics",
-      "natural language processing",
-      "Large Language Model",
-      "Retrieval-Augmented Generation",
-      "MLOps",
-      "model governance"
+      "model deployment"
     ],
-    "posted": "2026-11-13T05:00:00.000Z",
+    "posted": "2026-11-13T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
+      "$1.5B valuation",
       "Public"
     ]
   },
@@ -1902,6 +2074,33 @@
     "companyTier": "B",
     "companyBadges": [
       "$9.3B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:b734235e-cb0b-4960-b2b3-cb0f55e2c1d5",
+    "companyId": "company_afeaace04b48c29218ee873b4fecc677",
+    "company": "Booz Allen Hamilton",
+    "companyDomain": "boozallen.com",
+    "role": "Data Scientist, Senior",
+    "applyUrl": "https://www.landed.jobs/jobs/b734235e-cb0b-4960-b2b3-cb0f55e2c1d5?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Ab734235e-cb0b-4960-b2b3-cb0f55e2c1d5",
+    "location": "Springfield, VA",
+    "locations": [
+      "Springfield, VA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "SQL",
+      "JavaScript",
+      "TS"
+    ],
+    "posted": "2026-11-13T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
       "Public"
     ]
   },
@@ -1996,6 +2195,84 @@
     ]
   },
   {
+    "dedupeKey": "job:2304dc4d-2659-453e-bfcb-6f5393f1667f",
+    "companyId": "company_afeaace04b48c29218ee873b4fecc677",
+    "company": "Booz Allen Hamilton",
+    "companyDomain": "boozallen.com",
+    "role": "Data Scientist, Senior",
+    "applyUrl": "https://www.landed.jobs/jobs/2304dc4d-2659-453e-bfcb-6f5393f1667f?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A2304dc4d-2659-453e-bfcb-6f5393f1667f",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "Databricks"
+    ],
+    "posted": "2026-11-10T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:0631e5e8-6a0c-48a3-8b87-33053fce2810",
+    "companyId": "company_afeaace04b48c29218ee873b4fecc677",
+    "company": "Booz Allen Hamilton",
+    "companyDomain": "boozallen.com",
+    "role": "Data Scientist, Mid",
+    "applyUrl": "https://www.landed.jobs/jobs/0631e5e8-6a0c-48a3-8b87-33053fce2810?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A0631e5e8-6a0c-48a3-8b87-33053fce2810",
+    "location": "Arlington, VA",
+    "locations": [
+      "Arlington, VA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "mid",
+    "skills": [
+      "Python",
+      "Tableau",
+      "AWS"
+    ],
+    "posted": "2026-11-09T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:483d3f8a-0752-41ae-b66f-b68b57b7ad74",
+    "companyId": "company_afeaace04b48c29218ee873b4fecc677",
+    "company": "Booz Allen Hamilton",
+    "companyDomain": "boozallen.com",
+    "role": "Data Scientist, Mid",
+    "applyUrl": "https://www.landed.jobs/jobs/483d3f8a-0752-41ae-b66f-b68b57b7ad74?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A483d3f8a-0752-41ae-b66f-b68b57b7ad74",
+    "location": "Arlington, VA",
+    "locations": [
+      "Arlington, VA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "mid",
+    "skills": [
+      "Python",
+      "Tableau",
+      "AWS"
+    ],
+    "posted": "2026-11-09T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:bcb7d769-8f23-4065-9471-a7a952a8f81f",
     "companyId": "company_9b192260b5b6c2bcefeca834e488f720",
     "company": "Oscar Health",
@@ -2015,32 +2292,6 @@
       "SQL"
     ],
     "posted": "2026-11-06T21:53:55.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$9.4B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:f9d3265e-90ec-4188-9250-1cad6c689704",
-    "companyId": "company_9b192260b5b6c2bcefeca834e488f720",
-    "company": "Oscar Health",
-    "companyDomain": "hioscar.com",
-    "role": "Senior Data Scientist, Fraud",
-    "applyUrl": "https://www.landed.jobs/jobs/f9d3265e-90ec-4188-9250-1cad6c689704?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Af9d3265e-90ec-4188-9250-1cad6c689704",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "SQL"
-    ],
-    "posted": "2026-11-06T20:22:56.000Z",
     "companyTier": "B",
     "companyBadges": [
       "$9.4B valuation",
@@ -2109,36 +2360,112 @@
     ]
   },
   {
-    "dedupeKey": "job:a96347bf-fb3c-46c8-93c6-cefc49feda72",
-    "companyId": "company_10e3b0d05fdf90facbf943b783cb8264",
-    "company": "Fivetran",
-    "companyDomain": "fivetran.com",
-    "role": "Senior Pricing & Monetization Data Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/a96347bf-fb3c-46c8-93c6-cefc49feda72?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Aa96347bf-fb3c-46c8-93c6-cefc49feda72",
-    "location": "Oakland, CA",
+    "dedupeKey": "job:06db5929-3f31-4dfa-a0d9-7ffa4ae70d5f",
+    "companyId": "company_1ec3bf6454bd52ba1dfa6c72978816e9",
+    "company": "Steampunk",
+    "companyDomain": "steampunk.com",
+    "role": "Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/06db5929-3f31-4dfa-a0d9-7ffa4ae70d5f?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A06db5929-3f31-4dfa-a0d9-7ffa4ae70d5f",
+    "location": "McLean, VA",
     "locations": [
-      "Oakland, CA"
+      "McLean, VA"
     ],
-    "remote": "hybrid",
+    "remote": "",
     "region": "us",
     "family": "data_science_analytics",
     "level": "senior",
-    "skills": [
-      "dbt"
-    ],
-    "posted": "2026-11-06T14:45:08.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$5.6B valuation"
-    ]
+    "skills": [],
+    "posted": "2026-12-05T23:43:00.692Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
-    "dedupeKey": "job:e003385a-6f30-40d6-bc57-ec5ae72afa14",
-    "companyId": "company_f4fc36b60166d4e202b413b5fd2fdf56",
-    "company": "Porch",
-    "companyDomain": "porch.com",
-    "role": "Senior Data Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/e003385a-6f30-40d6-bc57-ec5ae72afa14?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Ae003385a-6f30-40d6-bc57-ec5ae72afa14",
+    "dedupeKey": "job:8fcb48d7-bc62-45e6-9ce5-9d3f243b93d7",
+    "companyId": "company_1ec3bf6454bd52ba1dfa6c72978816e9",
+    "company": "Steampunk",
+    "companyDomain": "steampunk.com",
+    "role": "Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/8fcb48d7-bc62-45e6-9ce5-9d3f243b93d7?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A8fcb48d7-bc62-45e6-9ce5-9d3f243b93d7",
+    "location": "McLean, VA",
+    "locations": [
+      "McLean, VA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-05T23:43:00.692Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:a2dbdb3c-580f-4deb-b8f3-b2d32943ce53",
+    "companyId": "company_1ec3bf6454bd52ba1dfa6c72978816e9",
+    "company": "Steampunk",
+    "companyDomain": "steampunk.com",
+    "role": "Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/a2dbdb3c-580f-4deb-b8f3-b2d32943ce53?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Aa2dbdb3c-580f-4deb-b8f3-b2d32943ce53",
+    "location": "McLean, VA",
+    "locations": [
+      "McLean, VA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-05T23:43:00.692Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:daa8adaf-fa0b-4f80-8f2e-fa683163d63c",
+    "companyId": "company_1ec3bf6454bd52ba1dfa6c72978816e9",
+    "company": "Steampunk",
+    "companyDomain": "steampunk.com",
+    "role": "Associate Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/daa8adaf-fa0b-4f80-8f2e-fa683163d63c?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Adaa8adaf-fa0b-4f80-8f2e-fa683163d63c",
+    "location": "McLean, VA",
+    "locations": [
+      "McLean, VA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "entry",
+    "skills": [],
+    "posted": "2026-12-05T23:43:00.692Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:ee41b560-e601-497f-880f-eebf555613c9",
+    "companyId": "company_1ec3bf6454bd52ba1dfa6c72978816e9",
+    "company": "Steampunk",
+    "companyDomain": "steampunk.com",
+    "role": "Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/ee41b560-e601-497f-880f-eebf555613c9?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Aee41b560-e601-497f-880f-eebf555613c9",
+    "location": "McLean, VA",
+    "locations": [
+      "McLean, VA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-05T23:43:00.692Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:55b56aa6-ff10-495e-9fa0-787cefbb2e38",
+    "companyId": "company_be3ecc7be0174c3b8b351f1910ffa71c",
+    "company": "Prove",
+    "companyDomain": "prove.com",
+    "role": "Lead Data Scientist, Verify & Prefill",
+    "applyUrl": "https://www.landed.jobs/jobs/55b56aa6-ff10-495e-9fa0-787cefbb2e38?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A55b56aa6-ff10-495e-9fa0-787cefbb2e38",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
@@ -2147,29 +2474,24 @@
     "region": "remote",
     "family": "data_science_analytics",
     "level": "senior",
-    "skills": [
-      "Python",
-      "SQL",
-      "A/B testing",
-      "BigQuery"
-    ],
-    "posted": "2026-11-06T00:00:00.000Z",
-    "companyTier": "B",
+    "skills": [],
+    "posted": "2026-12-04T22:21:39.000Z",
+    "companyTier": "C",
     "companyBadges": [
-      "$1.6B valuation",
-      "Public"
+      "$1B valuation"
     ]
   },
   {
-    "dedupeKey": "job:981a0067-be8f-4dd4-bc2a-a3a9a9c2ecc1",
-    "companyId": "company_afeaace04b48c29218ee873b4fecc677",
-    "company": "Booz Allen Hamilton",
-    "companyDomain": "boozallen.com",
-    "role": "Advanced Analytics Data Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/981a0067-be8f-4dd4-bc2a-a3a9a9c2ecc1?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A981a0067-be8f-4dd4-bc2a-a3a9a9c2ecc1",
-    "location": "Dahlgren, VA",
+    "dedupeKey": "job:d4bc91ac-5318-4690-8bda-079b8c48a813",
+    "companyId": "company_e9a2288974ad69353a5c38e9e25e639e",
+    "company": "LendingTree",
+    "companyDomain": "lendingtree.com",
+    "role": "Data Scientist, Insurance",
+    "applyUrl": "https://www.landed.jobs/jobs/d4bc91ac-5318-4690-8bda-079b8c48a813?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Ad4bc91ac-5318-4690-8bda-079b8c48a813",
+    "location": "Denver, CO · Charlotte, NC",
     "locations": [
-      "Dahlgren, VA"
+      "Denver, CO",
+      "Charlotte, NC"
     ],
     "remote": "hybrid",
     "region": "us",
@@ -2177,101 +2499,46 @@
     "level": "mid",
     "skills": [
       "Python",
-      "R",
       "SQL",
-      "NoSQL",
-      "MapReduce",
-      "Hadoop",
-      "Hive",
-      "EMR",
-      "Kafka",
-      "Spark",
-      "Gurobi",
-      "MySQL"
+      "Snowflake"
     ],
-    "posted": "2026-11-05T00:00:00.000Z",
-    "companyTier": "B",
+    "posted": "2026-12-04T21:50:04.000Z",
+    "companyTier": "C",
     "companyBadges": [
+      "$450M valuation",
       "Public"
     ]
   },
   {
-    "dedupeKey": "job:7fba46a0-4083-4cb2-8099-b874c150e892",
-    "companyId": "company_75bfd51f25521a9f6db5e5e8b6b0fc4b",
-    "company": "BAE Systems",
-    "companyDomain": "baesystems.com",
-    "role": "Data Scientist - Splunk/SOAR",
-    "applyUrl": "https://www.landed.jobs/jobs/7fba46a0-4083-4cb2-8099-b874c150e892?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A7fba46a0-4083-4cb2-8099-b874c150e892",
-    "location": "Herndon, VA",
+    "dedupeKey": "job:e94dc232-e971-4f14-a529-b8d1ae95b23f",
+    "companyId": "company_04b7ff2089dd82ff9f4ceaf25d9c494d",
+    "company": "SageSure",
+    "companyDomain": "sagesure.com",
+    "role": "Senior Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/e94dc232-e971-4f14-a529-b8d1ae95b23f?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Ae94dc232-e971-4f14-a529-b8d1ae95b23f",
+    "location": "Jersey City, NJ · Mountain View, CA",
     "locations": [
-      "Herndon, VA"
+      "Jersey City, NJ",
+      "Mountain View, CA"
     ],
     "remote": "",
     "region": "us",
     "family": "data_science_analytics",
     "level": "senior",
     "skills": [
-      "Splunk",
-      "Splunk SOAR",
-      "data extraction",
-      "data manipulation",
-      "log data analysis",
-      "statistical analysis",
-      "predictive modeling"
+      "LLM"
     ],
-    "posted": "2026-11-04T23:03:55.285Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
+    "posted": "2026-12-04T20:02:46.000Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
-    "dedupeKey": "job:520be820-094e-4495-bcf5-4b0e70f10ab5",
-    "companyId": "company_616a832b184607a9af106c77843ea2e8",
-    "company": "Hopper",
-    "companyDomain": "hopper.com",
-    "role": "Senior Data Scientist- Travel Tech",
-    "applyUrl": "https://www.landed.jobs/jobs/520be820-094e-4495-bcf5-4b0e70f10ab5?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A520be820-094e-4495-bcf5-4b0e70f10ab5",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US",
-      "New York City, NY",
-      "Austin, TX",
-      "Boston, MA",
-      "Dallas, TX"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "SQL",
-      "BigQuery",
-      "Python",
-      "Pandas",
-      "R",
-      "data mining",
-      "machine learning",
-      "statistical modeling",
-      "Tableau",
-      "Looker",
-      "Amplitude",
-      "automated and agentic workflows"
-    ],
-    "posted": "2026-11-04T17:54:51.815Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$5B valuation",
-      "Series G"
-    ]
-  },
-  {
-    "dedupeKey": "job:0250848b-c2d9-4c17-a892-82124789ec52",
-    "companyId": "company_db774df8ec1bb63550589e267bd79d24",
-    "company": "Monogram Health",
-    "companyDomain": "monogramhealth.com",
+    "dedupeKey": "job:2ee8ecf1-ddca-4207-80d8-43fe460a06f4",
+    "companyId": "company_56ea76b8222484f4064cb8e0bedd55e3",
+    "company": "Empower",
+    "companyDomain": "empower.com",
     "role": "Senior Data Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/0250848b-c2d9-4c17-a892-82124789ec52?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A0250848b-c2d9-4c17-a892-82124789ec52",
+    "applyUrl": "https://www.landed.jobs/jobs/2ee8ecf1-ddca-4207-80d8-43fe460a06f4?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A2ee8ecf1-ddca-4207-80d8-43fe460a06f4",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
@@ -2281,15 +2548,357 @@
     "family": "data_science_analytics",
     "level": "senior",
     "skills": [
-      "model evaluation",
-      "Databricks",
-      "Azure"
+      "Python",
+      "SQL",
+      "Tableau",
+      "Power BI",
+      "PyTorch",
+      "TensorFlow",
+      "LLMs",
+      "RAG",
+      "NLP"
     ],
-    "posted": "2026-12-04T00:03:04.532Z",
+    "posted": "2026-12-04T00:00:00.000Z",
+    "companyTier": "C",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:465de0a5-5b92-4c68-a4a8-5b012fa67364",
+    "companyId": "company_2e472a9fc04162fbebc3899996804ce4",
+    "company": "Torch Technologies, Inc.",
+    "companyDomain": "torchtechnologies.com",
+    "role": "Sr. Data Scientist/Intelligence Analyst",
+    "applyUrl": "https://www.landed.jobs/jobs/465de0a5-5b92-4c68-a4a8-5b012fa67364?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A465de0a5-5b92-4c68-a4a8-5b012fa67364",
+    "location": "Colorado Springs, CO",
+    "locations": [
+      "Colorado Springs, CO"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [
+      "CI/CD"
+    ],
+    "posted": "2026-12-04T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:760ab1dc-ae89-479b-92d7-1977e8e3290b",
+    "companyId": "company_ca540b7ff73e2a828d7e55151e7400a0",
+    "company": "Praxis Engineering",
+    "companyDomain": "praxiseng.com",
+    "role": "Data Scientist Sr Principal",
+    "applyUrl": "https://www.landed.jobs/jobs/760ab1dc-ae89-479b-92d7-1977e8e3290b?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A760ab1dc-ae89-479b-92d7-1977e8e3290b",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "principal",
+    "skills": [],
+    "posted": "2026-12-04T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:b56da498-0fd5-43a2-b600-f6b8f195f16e",
+    "companyId": "company_ca540b7ff73e2a828d7e55151e7400a0",
+    "company": "Praxis Engineering",
+    "companyDomain": "praxiseng.com",
+    "role": "Data Scientist-Mid",
+    "applyUrl": "https://www.landed.jobs/jobs/b56da498-0fd5-43a2-b600-f6b8f195f16e?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Ab56da498-0fd5-43a2-b600-f6b8f195f16e",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "mid",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-12-04T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:c5b429ae-1f56-4e50-96dc-d451cda29b9f",
+    "companyId": "company_ca540b7ff73e2a828d7e55151e7400a0",
+    "company": "Praxis Engineering",
+    "companyDomain": "praxiseng.com",
+    "role": "Data Scientist - SME, TS/SCI with Polygraph",
+    "applyUrl": "https://www.landed.jobs/jobs/c5b429ae-1f56-4e50-96dc-d451cda29b9f?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Ac5b429ae-1f56-4e50-96dc-d451cda29b9f",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [
+      "SQL",
+      "containerization",
+      "continuous integration",
+      "AWS",
+      "Google Cloud",
+      "Azure",
+      "Spark",
+      "Airflow",
+      "Databricks",
+      "Kubernetes"
+    ],
+    "posted": "2026-12-04T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:c5d0c935-36dc-4340-b2ca-339ba2d271ed",
+    "companyId": "company_63e4dde4eb8402c4975e52d83fc5adf1",
+    "company": "Brightvision",
+    "companyDomain": "brightvision.com",
+    "role": "Senior Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/c5d0c935-36dc-4340-b2ca-339ba2d271ed?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Ac5d0c935-36dc-4340-b2ca-339ba2d271ed",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Plano, TX"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [
+      "natural language processing",
+      "recommendation systems",
+      "Spark",
+      "Snowflake",
+      "BigQuery",
+      "Databricks",
+      "SQL",
+      "CI/CD",
+      "model deployment"
+    ],
+    "posted": "2026-12-04T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:e2d63ad7-5e7a-4e2d-be68-49d091163411",
+    "companyId": "company_9330cf7cd85ef20e4da3d15212d8fda5",
+    "company": "Radiance Technologies",
+    "companyDomain": "radiancetech.com",
+    "role": "Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/e2d63ad7-5e7a-4e2d-be68-49d091163411?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Ae2d63ad7-5e7a-4e2d-be68-49d091163411",
+    "location": "Colorado Springs, CO",
+    "locations": [
+      "Colorado Springs, CO"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-04T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:f9b57f20-0f5c-4b6e-a55f-09dfb06dd66b",
+    "companyId": "company_2e472a9fc04162fbebc3899996804ce4",
+    "company": "Torch Technologies, Inc.",
+    "companyDomain": "torchtechnologies.com",
+    "role": "Sr. Data Scientist for Space Operations",
+    "applyUrl": "https://www.landed.jobs/jobs/f9b57f20-0f5c-4b6e-a55f-09dfb06dd66b?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Af9b57f20-0f5c-4b6e-a55f-09dfb06dd66b",
+    "location": "Colorado Springs, CO",
+    "locations": [
+      "Colorado Springs, CO"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [
+      "Go",
+      "AWS",
+      "Azure",
+      "Kubernetes",
+      "Docker",
+      "Triton",
+      "CI/CD"
+    ],
+    "posted": "2026-12-04T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:4362d8d6-33cf-4029-a661-d16dfd6324e7",
+    "companyId": "company_10f38c5191ae41bda5e94419f8cea32e",
+    "company": "ENGIE",
+    "companyDomain": "engie.com",
+    "role": "Data Scientist, Senior",
+    "applyUrl": "https://www.landed.jobs/jobs/4362d8d6-33cf-4029-a661-d16dfd6324e7?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A4362d8d6-33cf-4029-a661-d16dfd6324e7",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "posted": "2026-12-03T23:51:09.430Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:d92709b7-88c3-4bda-ae92-30cd0f9bad16",
+    "companyId": "company_c407703d330962aee3537f0b7dacaf02",
+    "company": "Mobius Materials",
+    "companyDomain": "mobiusmaterials.com",
+    "role": "Insider Threat Data Scientist and Analyst",
+    "applyUrl": "https://www.landed.jobs/jobs/d92709b7-88c3-4bda-ae92-30cd0f9bad16?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Ad92709b7-88c3-4bda-ae92-30cd0f9bad16",
+    "location": "Suitland, MD",
+    "locations": [
+      "Suitland, MD"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "SQL",
+      "natural language processing"
+    ],
+    "posted": "2026-12-03T21:07:37.000Z",
     "companyTier": "C",
     "companyBadges": [
-      "Series C"
+      "Seed"
     ]
+  },
+  {
+    "dedupeKey": "job:24bb6a62-4f89-4cff-89e6-ec25f14a745d",
+    "companyId": "company_0ddd57523d9ea3b7f61725129fa26a8f",
+    "company": "EXL",
+    "companyDomain": "exlservice.com",
+    "role": "Senior Marketing Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/24bb6a62-4f89-4cff-89e6-ec25f14a745d?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A24bb6a62-4f89-4cff-89e6-ec25f14a745d",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-03T17:24:47.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:104f784e-5dcb-4977-b42a-d00174b1d4e4",
+    "companyId": "company_79c5e8c09b485400c496539aae97a725",
+    "company": "Incedo",
+    "companyDomain": "incedoinc.com",
+    "role": "Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/104f784e-5dcb-4977-b42a-d00174b1d4e4?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A104f784e-5dcb-4977-b42a-d00174b1d4e4",
+    "location": "New Jersey, NJ",
+    "locations": [
+      "New Jersey, NJ"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "staff",
+    "skills": [
+      "Python",
+      "TensorFlow",
+      "SQL"
+    ],
+    "posted": "2026-12-03T03:58:03.749Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:29903696-b9c4-4a26-ba0a-74dbf2f315fe",
+    "companyId": "company_79c5e8c09b485400c496539aae97a725",
+    "company": "Incedo",
+    "companyDomain": "incedoinc.com",
+    "role": "Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/29903696-b9c4-4a26-ba0a-74dbf2f315fe?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A29903696-b9c4-4a26-ba0a-74dbf2f315fe",
+    "location": "New Jersey, NJ",
+    "locations": [
+      "New Jersey, NJ"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "staff",
+    "skills": [
+      "Python",
+      "TensorFlow",
+      "SQL"
+    ],
+    "posted": "2026-12-03T03:58:03.749Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:669ca49b-4ae3-486e-ab69-3e886c689696",
+    "companyId": "company_79c5e8c09b485400c496539aae97a725",
+    "company": "Incedo",
+    "companyDomain": "incedoinc.com",
+    "role": "Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/669ca49b-4ae3-486e-ab69-3e886c689696?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A669ca49b-4ae3-486e-ab69-3e886c689696",
+    "location": "New Jersey, NJ",
+    "locations": [
+      "New Jersey, NJ"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "staff",
+    "skills": [
+      "Python",
+      "TensorFlow",
+      "SQL"
+    ],
+    "posted": "2026-12-03T03:58:03.749Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:96932d5b-4727-46f5-852c-d92376f86e50",
+    "companyId": "company_79c5e8c09b485400c496539aae97a725",
+    "company": "Incedo",
+    "companyDomain": "incedoinc.com",
+    "role": "Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/96932d5b-4727-46f5-852c-d92376f86e50?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A96932d5b-4727-46f5-852c-d92376f86e50",
+    "location": "New Jersey, NJ",
+    "locations": [
+      "New Jersey, NJ"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "staff",
+    "skills": [
+      "Python",
+      "TensorFlow",
+      "SQL"
+    ],
+    "posted": "2026-12-03T03:58:03.749Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
     "dedupeKey": "job:7462b651-e683-40cc-80b3-0641e1183bd2",
@@ -2310,6 +2919,29 @@
       "Python"
     ],
     "posted": "2026-12-02T23:17:36.126Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:9d924a2c-0f2e-4ece-b6ba-9674bc86d381",
+    "companyId": "company_634babe35cdf0b3d0521eda84f59e937",
+    "company": "Wipro Limited",
+    "companyDomain": "wipro.com",
+    "role": "Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/9d924a2c-0f2e-4ece-b6ba-9674bc86d381?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A9d924a2c-0f2e-4ece-b6ba-9674bc86d381",
+    "location": "Seattle, WA",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "",
+    "skills": [
+      "Snowflake",
+      "Python"
+    ],
+    "posted": "2026-12-02T19:34:33.967Z",
     "companyTier": "U",
     "companyBadges": []
   },
@@ -2412,6 +3044,53 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:be06fb4d-1ecb-441f-99de-e282553bb990",
+    "companyId": "company_2e472a9fc04162fbebc3899996804ce4",
+    "company": "Torch Technologies, Inc.",
+    "companyDomain": "torchtechnologies.com",
+    "role": "Data Scientist/Intelligence Analyst",
+    "applyUrl": "https://www.landed.jobs/jobs/be06fb4d-1ecb-441f-99de-e282553bb990?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Abe06fb4d-1ecb-441f-99de-e282553bb990",
+    "location": "Colorado Springs, CO",
+    "locations": [
+      "Colorado Springs, CO"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "",
+    "skills": [],
+    "posted": "2026-12-02T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:de38c45d-2748-42e6-9d78-699a4aa36573",
+    "companyId": "company_2e472a9fc04162fbebc3899996804ce4",
+    "company": "Torch Technologies, Inc.",
+    "companyDomain": "torchtechnologies.com",
+    "role": "Data Scientist for Space Operations",
+    "applyUrl": "https://www.landed.jobs/jobs/de38c45d-2748-42e6-9d78-699a4aa36573?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Ade38c45d-2748-42e6-9d78-699a4aa36573",
+    "location": "Colorado Springs, CO",
+    "locations": [
+      "Colorado Springs, CO"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "mid",
+    "skills": [
+      "Go",
+      "AWS",
+      "Azure",
+      "Kubernetes",
+      "Docker",
+      "Triton"
+    ],
+    "posted": "2026-12-02T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:ef7c3502-1098-453a-89fd-6c38eb7322d9",
     "companyId": "company_93ff4dd476a24ff0b729f6d6523d12ca",
     "company": "Northrop Grumman",
@@ -2459,26 +3138,6 @@
       "SQL"
     ],
     "posted": "2026-12-01T20:10:40.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:e727b14b-4170-4c23-8c7d-48579608305e",
-    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
-    "company": "Ford",
-    "companyDomain": "ford.com",
-    "role": "Data Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/e727b14b-4170-4c23-8c7d-48579608305e?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Ae727b14b-4170-4c23-8c7d-48579608305e",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Dearborn, MI"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_science_analytics",
-    "level": "",
-    "skills": [],
-    "posted": "2026-12-01T17:14:02.000Z",
     "companyTier": "U",
     "companyBadges": []
   },
@@ -3033,6 +3692,26 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:0a6ef8a1-9b60-4292-a46b-a048a3d97a8e",
+    "companyId": "company_5d6c3d5285ffc20bfbfee3513e38d63b",
+    "company": "RB Global",
+    "companyDomain": "rbglobal.com",
+    "role": "Senior Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/0a6ef8a1-9b60-4292-a46b-a048a3d97a8e?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A0a6ef8a1-9b60-4292-a46b-a048a3d97a8e",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-24T19:57:12.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:8a8874c4-8918-4b78-b8ed-cf85d1571a4b",
     "companyId": "company_68c1e55b7e7549913f34030a5f0d49a9",
     "company": "LinkedIn",
@@ -3276,6 +3955,54 @@
     ]
   },
   {
+    "dedupeKey": "job:6cb8245c-166f-4fde-a4dd-1123f28e3cba",
+    "companyId": "company_13bd1526f02d0b854874ded8c77b371d",
+    "company": "Castleton Commodities International",
+    "companyDomain": "cci.com",
+    "role": "Vice President, Data Scientist - US Power & Natural Gas",
+    "applyUrl": "https://www.landed.jobs/jobs/6cb8245c-166f-4fde-a4dd-1123f28e3cba?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A6cb8245c-166f-4fde-a4dd-1123f28e3cba",
+    "location": "Houston, TX",
+    "locations": [
+      "Houston, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "vp",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "posted": "2026-11-23T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:7b1bc4d3-2962-47f6-ae6b-ef1978df72be",
+    "companyId": "company_481615aedeed3c13eb52430a06c541a4",
+    "company": "Berry Street",
+    "companyDomain": "berrystreet.co",
+    "role": "Senior Data Scientist, Growth",
+    "applyUrl": "https://www.landed.jobs/jobs/7b1bc4d3-2962-47f6-ae6b-ef1978df72be?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A7b1bc4d3-2962-47f6-ae6b-ef1978df72be",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [
+      "go",
+      "causal inference",
+      "dbt",
+      "BigQuery"
+    ],
+    "posted": "2026-11-23T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:12e507f0-d4ee-44a3-8dd7-5b5475bd45f1",
     "companyId": "company_f085e662af40d547ec2b364e38fc7777",
     "company": "Stitch Fix",
@@ -3430,29 +4157,6 @@
     ]
   },
   {
-    "dedupeKey": "job:5e721253-397c-4d30-8cb5-42e807350e52",
-    "companyId": "company_b6900faae30461c63c4f1e2b1cff78c8",
-    "company": "Icfexternal",
-    "companyDomain": "icf.com",
-    "role": "Data Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/5e721253-397c-4d30-8cb5-42e807350e52?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A5e721253-397c-4d30-8cb5-42e807350e52",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Bethesda, MD"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "Tableau",
-      "Power BI"
-    ],
-    "posted": "2026-11-20T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
     "dedupeKey": "job:ef00dbff-c61d-4343-8da9-d17db961c5a9",
     "companyId": "company_d37f836f412fcebd867eaa0f6188cab7",
     "company": "Citizen",
@@ -3605,54 +4309,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:89e2e3e0-7fbf-43d2-9f8a-ced9198b57ba",
-    "companyId": "company_6312e0d62dd0bca72562eba5884c18bd",
-    "company": "Muttdata",
-    "companyDomain": "muttdata.com",
-    "role": "Data Scientist Senior - Causal Inference - Databricks",
-    "applyUrl": "https://www.landed.jobs/jobs/89e2e3e0-7fbf-43d2-9f8a-ced9198b57ba?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A89e2e3e0-7fbf-43d2-9f8a-ced9198b57ba",
-    "location": "🌐 Remote (Worldwide)",
-    "locations": [
-      "Remote"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "go",
-      "Spark",
-      "Databricks"
-    ],
-    "posted": "2026-11-18T21:17:41.771Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:8edfb5dd-cb3e-42ff-9795-080da964e580",
-    "companyId": "company_6312e0d62dd0bca72562eba5884c18bd",
-    "company": "Muttdata",
-    "companyDomain": "muttdata.com",
-    "role": "Data Scientist Senior - Causal Inference - Databricks",
-    "applyUrl": "https://www.landed.jobs/jobs/8edfb5dd-cb3e-42ff-9795-080da964e580?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A8edfb5dd-cb3e-42ff-9795-080da964e580",
-    "location": "🌐 Remote (Mexico)",
-    "locations": [
-      "Mexico"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "go",
-      "Spark",
-      "Databricks"
-    ],
-    "posted": "2026-11-18T21:17:19.080Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
     "dedupeKey": "job:91a0895c-94ea-4037-aaf2-12ece18ceb4e",
     "companyId": "company_eb28bfe8806064b116c5a7e7c0ecca3e",
     "company": "CME Group",
@@ -3787,26 +4443,6 @@
     ],
     "posted": "2026-11-17T17:34:56.000Z",
     "companyTier": "C",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:c29dcbc4-58c2-410d-8af0-9c22b309dd05",
-    "companyId": "company_b54c3e97c5f94276c4a051be178f4c9d",
-    "company": "Unitek Learning",
-    "companyDomain": "uniteklearning.com",
-    "role": "Principal Data Scientist – Business Insights",
-    "applyUrl": "https://www.landed.jobs/jobs/c29dcbc4-58c2-410d-8af0-9c22b309dd05?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Ac29dcbc4-58c2-410d-8af0-9c22b309dd05",
-    "location": "Tempe, AZ",
-    "locations": [
-      "Tempe, AZ"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "principal",
-    "skills": [],
-    "posted": "2026-11-17T16:20:54.982Z",
-    "companyTier": "U",
     "companyBadges": []
   },
   {
@@ -3997,6 +4633,29 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:7c263299-b7d2-449c-8bfa-70389fcb3365",
+    "companyId": "company_2e472a9fc04162fbebc3899996804ce4",
+    "company": "Torch Technologies, Inc.",
+    "companyDomain": "torchtechnologies.com",
+    "role": "Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/7c263299-b7d2-449c-8bfa-70389fcb3365?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A7c263299-b7d2-449c-8bfa-70389fcb3365",
+    "location": "Colorado Springs, CO",
+    "locations": [
+      "Colorado Springs, CO"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "mid",
+    "skills": [
+      "CI/CD",
+      "Kubernetes"
+    ],
+    "posted": "2026-11-16T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:9c5343c0-ae03-4297-b0dc-2e4f9d1252d1",
     "companyId": "company_cd7cafedd4cb92069ac10dd0948dfa63",
     "company": "wrtn technologies",
@@ -4013,6 +4672,26 @@
     "level": "",
     "skills": [],
     "posted": "2026-11-16T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:ecf97ca8-0c12-4270-ac1f-b63724354ae9",
+    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
+    "company": "Ford",
+    "companyDomain": "ford.com",
+    "role": "Data Scientist - AI",
+    "applyUrl": "https://www.landed.jobs/jobs/ecf97ca8-0c12-4270-ac1f-b63724354ae9?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Aecf97ca8-0c12-4270-ac1f-b63724354ae9",
+    "location": "Palo Alto, CA",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "",
+    "skills": [],
+    "posted": "2026-11-15T18:56:11.000Z",
     "companyTier": "U",
     "companyBadges": []
   },
@@ -4070,33 +4749,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:6ea36c29-c42a-4df9-b4ff-bc30961f331a",
-    "companyId": "company_b6900faae30461c63c4f1e2b1cff78c8",
-    "company": "Icfexternal",
-    "companyDomain": "icf.com",
-    "role": "Data Scientist - Remote USA",
-    "applyUrl": "https://www.landed.jobs/jobs/6ea36c29-c42a-4df9-b4ff-bc30961f331a?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A6ea36c29-c42a-4df9-b4ff-bc30961f331a",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Reston, VA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_science_analytics",
-    "level": "mid",
-    "skills": [
-      "Python",
-      "SQL",
-      "PostgreSQL",
-      "Databricks",
-      "AWS",
-      "Spark"
-    ],
-    "posted": "2026-11-13T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
     "dedupeKey": "job:a816b6c9-5a4d-4305-bc67-14ce71cda942",
     "companyId": "company_adb658a3200847ea6e6658c0120ff933",
     "company": "Acxiom",
@@ -4124,6 +4776,27 @@
       "LLMs",
       "RAG"
     ],
+    "posted": "2026-11-13T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:db7e09f5-ec9c-4536-bdf3-bebc8f3049d2",
+    "companyId": "company_193f7117eda260a333beca9821d84ca8",
+    "company": "Tiger Analytics",
+    "companyDomain": "tigeranalytics.com",
+    "role": "Senior Data Scientist - Pharma Commercial Analytics",
+    "applyUrl": "https://www.landed.jobs/jobs/db7e09f5-ec9c-4536-bdf3-bebc8f3049d2?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Adb7e09f5-ec9c-4536-bdf3-bebc8f3049d2",
+    "location": "Jersey City, NJ · New York City, NY",
+    "locations": [
+      "Jersey City, NJ",
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [],
     "posted": "2026-11-13T00:00:00.000Z",
     "companyTier": "U",
     "companyBadges": []
@@ -4224,6 +4897,30 @@
       "$740M valuation",
       "Public"
     ]
+  },
+  {
+    "dedupeKey": "job:0dd70664-9a49-4bd9-b416-d4cd1656dbcd",
+    "companyId": "company_211114ad46e569e0e4fe185bf67e7be5",
+    "company": "Elanco",
+    "companyDomain": "elanco.com",
+    "role": "R&D Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/0dd70664-9a49-4bd9-b416-d4cd1656dbcd?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A0dd70664-9a49-4bd9-b416-d4cd1656dbcd",
+    "location": "Indianapolis, IN",
+    "locations": [
+      "Indianapolis, IN"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "SQL",
+      "NLP"
+    ],
+    "posted": "2026-11-12T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
     "dedupeKey": "job:31c99385-46e3-4065-b2e3-2460c5485825",
@@ -4401,6 +5098,58 @@
       "$630M valuation",
       "Public"
     ]
+  },
+  {
+    "dedupeKey": "job:acc21f15-97f5-4923-a2a3-59c49c532f79",
+    "companyId": "company_75e3bc2232c5e1a8e6eeb6a633d30cca",
+    "company": "The Carlyle Group",
+    "companyDomain": "carlyle.com",
+    "role": "Investment Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/acc21f15-97f5-4923-a2a3-59c49c532f79?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Aacc21f15-97f5-4923-a2a3-59c49c532f79",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [
+      "swift",
+      "Python",
+      "SQL"
+    ],
+    "posted": "2026-11-10T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:c1dc2354-99ef-4929-994c-70aa83c423bf",
+    "companyId": "company_294d4d555f9bc29b06f68aef65d454a6",
+    "company": "Lyten",
+    "companyDomain": "lyten.com",
+    "role": "Staff Battery Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/c1dc2354-99ef-4929-994c-70aa83c423bf?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Ac1dc2354-99ef-4929-994c-70aa83c423bf",
+    "location": "San Jose, CA",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "staff",
+    "skills": [
+      "Python",
+      "SQL",
+      "PyTorch",
+      "TensorFlow",
+      "LLMs",
+      "RAG",
+      "Spark"
+    ],
+    "posted": "2026-11-10T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
     "dedupeKey": "job:1ed9e6dd-372d-49e2-b86b-dd6d3ae36935",
@@ -4658,6 +5407,111 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:31ed8f8f-2a18-4b5f-a935-81956aea0b7b",
+    "companyId": "company_dc47d7ce29a8c36324fa2c196f3e937f",
+    "company": "Rhythm Pharmaceuticals Inc.",
+    "companyDomain": "rhythmtx.com",
+    "role": "Federated Registry Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/31ed8f8f-2a18-4b5f-a935-81956aea0b7b?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A31ed8f8f-2a18-4b5f-a935-81956aea0b7b",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Madrid, Spain",
+      "London, UK",
+      "Paris, France",
+      "Amsterdam, Netherlands"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [
+      "data collection (mapping, transformation, quality-check)",
+      "federated analyses specifications and outputs",
+      "OMOP CDM-based environment",
+      "healthcare data sources",
+      "clinical registries",
+      "electronic health records",
+      "claims databases",
+      "healthcare databases",
+      "real-world evidence projects"
+    ],
+    "posted": "2026-11-06T00:00:00.000Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:3c8b095c-abbc-47c4-9124-dd92d7f36b35",
+    "companyId": "company_d4ed29c11d3e1867937f29b4a7b35de5",
+    "company": "RELX",
+    "companyDomain": "relx.com",
+    "role": "Senior Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/3c8b095c-abbc-47c4-9124-dd92d7f36b35?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A3c8b095c-abbc-47c4-9124-dd92d7f36b35",
+    "location": "Philadelphia, PA +6",
+    "locations": [
+      "Philadelphia, PA",
+      "Maryland, Australia",
+      "Massachusetts, MA",
+      "Delaware, DE",
+      "Pennsylvania, PA",
+      "New Jersey, NJ",
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [
+      "machine learning",
+      "natural language processing",
+      "large language models",
+      "retrieval systems",
+      "knowledge graphs",
+      "generative AI",
+      "Python",
+      "PyTorch",
+      "TensorFlow",
+      "Hugging Face",
+      "LangChain",
+      "LangGraph"
+    ],
+    "posted": "2026-11-06T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$61.5B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:e003385a-6f30-40d6-bc57-ec5ae72afa14",
+    "companyId": "company_f4fc36b60166d4e202b413b5fd2fdf56",
+    "company": "Porch",
+    "companyDomain": "porch.com",
+    "role": "Senior Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/e003385a-6f30-40d6-bc57-ec5ae72afa14?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Ae003385a-6f30-40d6-bc57-ec5ae72afa14",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "SQL",
+      "A/B testing",
+      "BigQuery"
+    ],
+    "posted": "2026-11-06T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$1.6B valuation",
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:6f02cc50-032c-4663-9389-29a6d9bfb792",
     "companyId": "company_0a44e590ea03d00eb3ddc4dbba4c4b69",
     "company": "M9 Solutions",
@@ -4738,6 +5592,124 @@
     ]
   },
   {
+    "dedupeKey": "job:b0ceb4a9-a8af-44a6-93c7-7833da3ad305",
+    "companyId": "company_e215e7f0632b5dcf7cfe0ddc13e85c35",
+    "company": "ŌURA",
+    "companyDomain": "ouraring.com",
+    "role": "Senior Data Scientist, Hardware Quality",
+    "applyUrl": "https://www.landed.jobs/jobs/b0ceb4a9-a8af-44a6-93c7-7833da3ad305?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Ab0ceb4a9-a8af-44a6-93c7-7833da3ad305",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [
+      "SQL",
+      "Python",
+      "statistical modeling",
+      "machine learning",
+      "survival analysis",
+      "hazard modeling",
+      "accelerated-life testing",
+      "degradation modeling",
+      "warranty forecasting",
+      "experimentation"
+    ],
+    "posted": "2026-11-05T03:52:28.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hardware 50",
+      "$11B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:e65d29cb-c2e0-4382-a2a0-c88a2276f1d2",
+    "companyId": "company_bea34bc9d29d0ab7935c486e89f3e7bf",
+    "company": "Zillow",
+    "companyDomain": "zillow.com",
+    "role": "Principal Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/e65d29cb-c2e0-4382-a2a0-c88a2276f1d2?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Ae65d29cb-c2e0-4382-a2a0-c88a2276f1d2",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_science_analytics",
+    "level": "principal",
+    "skills": [
+      "LLM-as-a-judge",
+      "data science",
+      "UX Research",
+      "Applied Science",
+      "metric design",
+      "KPI",
+      "OKR"
+    ],
+    "posted": "2026-11-05T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Remote 200",
+      "$7.8B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:7fba46a0-4083-4cb2-8099-b874c150e892",
+    "companyId": "company_75bfd51f25521a9f6db5e5e8b6b0fc4b",
+    "company": "BAE Systems",
+    "companyDomain": "baesystems.com",
+    "role": "Data Scientist - Splunk/SOAR",
+    "applyUrl": "https://www.landed.jobs/jobs/7fba46a0-4083-4cb2-8099-b874c150e892?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A7fba46a0-4083-4cb2-8099-b874c150e892",
+    "location": "Herndon, VA",
+    "locations": [
+      "Herndon, VA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [
+      "Splunk",
+      "Splunk SOAR",
+      "data extraction",
+      "data manipulation",
+      "log data analysis",
+      "statistical analysis",
+      "predictive modeling"
+    ],
+    "posted": "2026-11-04T23:03:55.285Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:575f52a8-f43b-40cf-9c36-43363c4dc8ec",
+    "companyId": "company_0ab2b7aab7cd6f9d01b06ad43202c0b1",
+    "company": "ADT",
+    "companyDomain": "adt.com",
+    "role": "Sr. Principal Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/575f52a8-f43b-40cf-9c36-43363c4dc8ec?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A575f52a8-f43b-40cf-9c36-43363c4dc8ec",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Irving, TX"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_science_analytics",
+    "level": "principal",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "posted": "2026-11-04T22:46:58.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:0e76775a-0b5b-4bd9-82bf-709c8289f52d",
     "companyId": "company_020acb78ee3edf9172d4d3d8f724fcf2",
     "company": "NerdWallet",
@@ -4803,6 +5775,46 @@
     ]
   },
   {
+    "dedupeKey": "job:520be820-094e-4495-bcf5-4b0e70f10ab5",
+    "companyId": "company_616a832b184607a9af106c77843ea2e8",
+    "company": "Hopper",
+    "companyDomain": "hopper.com",
+    "role": "Senior Data Scientist- Travel Tech",
+    "applyUrl": "https://www.landed.jobs/jobs/520be820-094e-4495-bcf5-4b0e70f10ab5?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A520be820-094e-4495-bcf5-4b0e70f10ab5",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US",
+      "New York City, NY",
+      "Austin, TX",
+      "Boston, MA",
+      "Dallas, TX"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [
+      "SQL",
+      "BigQuery",
+      "Python",
+      "Pandas",
+      "R",
+      "data mining",
+      "machine learning",
+      "statistical modeling",
+      "Tableau",
+      "Looker",
+      "Amplitude",
+      "automated and agentic workflows"
+    ],
+    "posted": "2026-11-04T17:54:51.815Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$5B valuation",
+      "Series G"
+    ]
+  },
+  {
     "dedupeKey": "job:f21722c0-a701-4f68-a5ca-9c52f14c5078",
     "companyId": "company_050ec85b05037ff297252aab1a39a1d1",
     "company": "Foley",
@@ -4834,6 +5846,115 @@
     "posted": "2026-11-04T16:46:25.992Z",
     "companyTier": "U",
     "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:6d0e23cd-4234-4264-afb8-8885d4936178",
+    "companyId": "company_a3376e033b100e6187c12f26f1d7a32c",
+    "company": "Mercury",
+    "companyDomain": "mercury.com",
+    "role": "Staff Data Scientist - Credit and Lending ML",
+    "applyUrl": "https://www.landed.jobs/jobs/6d0e23cd-4234-4264-afb8-8885d4936178?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A6d0e23cd-4234-4264-afb8-8885d4936178",
+    "location": "🌐 Remote (Canada, US)",
+    "locations": [
+      "New York City, NY",
+      "Canada"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_science_analytics",
+    "level": "staff",
+    "skills": [],
+    "posted": "2026-11-04T16:44:21.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp FinTech 50",
+      "$5.2B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:9e35b247-883f-442e-b3ad-53645b1528e5",
+    "companyId": "company_a3376e033b100e6187c12f26f1d7a32c",
+    "company": "Mercury",
+    "companyDomain": "mercury.com",
+    "role": "Senior Data Scientist - Credit and Lending ML",
+    "applyUrl": "https://www.landed.jobs/jobs/9e35b247-883f-442e-b3ad-53645b1528e5?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A9e35b247-883f-442e-b3ad-53645b1528e5",
+    "location": "🌐 Remote (Canada, US)",
+    "locations": [
+      "New York City, NY",
+      "Canada"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "modeling on bank transaction data"
+    ],
+    "posted": "2026-11-04T16:33:11.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp FinTech 50",
+      "$5.2B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:d66a3cad-fdbd-401e-a6c0-ccb6ffbed286",
+    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
+    "company": "OpenAI",
+    "companyDomain": "openai.com",
+    "role": "Data Scientist, Analytics Enablement",
+    "applyUrl": "https://www.landed.jobs/jobs/d66a3cad-fdbd-401e-a6c0-ccb6ffbed286?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Ad66a3cad-fdbd-401e-a6c0-ccb6ffbed286",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "",
+    "skills": [
+      "SQL",
+      "analytical data-modeling"
+    ],
+    "posted": "2026-11-04T02:20:48.500Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$852B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:628556c2-780d-429e-8b1a-f6beb333736a",
+    "companyId": "company_c0df3da73ab6a4f316b6352d5ded4778",
+    "company": "HP",
+    "companyDomain": "hp.com",
+    "role": "AI Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/628556c2-780d-429e-8b1a-f6beb333736a?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A628556c2-780d-429e-8b1a-f6beb333736a",
+    "location": "Spring, TX",
+    "locations": [
+      "Spring, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "",
+    "skills": [
+      "large language models",
+      "prompt engineering",
+      "vector databases",
+      "Retrieval-Augmented Generation (RAG)",
+      "search engines",
+      "machine learning",
+      "data analytics",
+      "statistical modeling"
+    ],
+    "posted": "2026-11-04T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$24.9B valuation",
+      "Public"
+    ]
   },
   {
     "dedupeKey": "job:c1d7a4ec-c7f2-4876-8e72-415684e493d5",
@@ -5086,6 +6207,65 @@
     ]
   },
   {
+    "dedupeKey": "job:76d70559-e880-4d2b-9d96-db16b77e492d",
+    "companyId": "company_75f3d63182bdeeb6c00395e656dadafc",
+    "company": "FIS",
+    "companyDomain": "fisglobal.com",
+    "role": "Data Scientist Lead",
+    "applyUrl": "https://www.landed.jobs/jobs/76d70559-e880-4d2b-9d96-db16b77e492d?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A76d70559-e880-4d2b-9d96-db16b77e492d",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "",
+    "skills": [
+      "Python",
+      "SQL",
+      "Spark",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn",
+      "Matplotlib",
+      "Seaborn",
+      "Plotly",
+      "Databricks",
+      "AWS"
+    ],
+    "posted": "2026-11-03T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$19.3B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:95dfc815-ae98-4f3c-9094-3f8b403a1916",
+    "companyId": "company_9b6ab6a3a0ffe7a6e9ad98c8e6b1d096",
+    "company": "People Inc.",
+    "companyDomain": "people.inc",
+    "role": "Senior Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/95dfc815-ae98-4f3c-9094-3f8b403a1916?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A95dfc815-ae98-4f3c-9094-3f8b403a1916",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [
+      "recommendation engine",
+      "embedding models and vector retrieval (e.g., Milvus, Pinecone, or Vertex AI Vector Search)",
+      "adaptive recommendation and experimentation methods; multi-armed or contextual bandits"
+    ],
+    "posted": "2026-11-03T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:bc3023d7-05ac-4901-bdf1-67e063aca4b9",
     "companyId": "company_f11e0d970ebd8027847d13c8baf5579c",
     "company": "Digital Turbine",
@@ -5213,6 +6393,34 @@
     "posted": "2026-11-02T19:15:19.535Z",
     "companyTier": "U",
     "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:6ea4bd59-0e04-465a-b8a6-06cfa8d7f04e",
+    "companyId": "company_1ffda32ad70e3cac6d6a04e2fbb00c06",
+    "company": "Stripe",
+    "companyDomain": "stripe.com",
+    "role": "Data Scientist, FX Quantitative Research",
+    "applyUrl": "https://www.landed.jobs/jobs/6ea4bd59-0e04-465a-b8a6-06cfa8d7f04e?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A6ea4bd59-0e04-465a-b8a6-06cfa8d7f04e",
+    "location": "New York City, NY · US",
+    "locations": [
+      "New York City, NY",
+      "US"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [
+      "Spark",
+      "Airflow",
+      "Flyte"
+    ],
+    "posted": "2026-11-02T18:54:08.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "YC S09",
+      "$159B valuation"
+    ]
   },
   {
     "dedupeKey": "job:720a146d-85ef-48a9-9854-bb48fac9db0d",
@@ -5429,35 +6637,6 @@
       "TrueUp Remote 200",
       "$5.8B valuation"
     ]
-  },
-  {
-    "dedupeKey": "job:a4cdbf10-d269-4807-b8dd-bfeaff467ad0",
-    "companyId": "company_68c1e55b7e7549913f34030a5f0d49a9",
-    "company": "LinkedIn",
-    "companyDomain": "linkedin.com",
-    "role": "Senior Data Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/a4cdbf10-d269-4807-b8dd-bfeaff467ad0?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Aa4cdbf10-d269-4807-b8dd-bfeaff467ad0",
-    "location": "Sunnyvale, CA",
-    "locations": [
-      "Sunnyvale, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "SQL",
-      "Python",
-      "A/B testing",
-      "causal inference methods",
-      "data-centric presentations",
-      "visualization tools",
-      "applied statistics and statistical modeling",
-      "experimentation (design, analysis, variance reduction)"
-    ],
-    "posted": "2026-10-30T19:13:07.920Z",
-    "companyTier": "U",
-    "companyBadges": []
   },
   {
     "dedupeKey": "job:c30473b5-8375-4952-928f-ead70689895f",
@@ -6104,6 +7283,61 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:383f45a9-d8d0-47f8-9706-b5b1b6ff7b33",
+    "companyId": "company_23fd4cb1df8d3cefcdf1db2ec2151517",
+    "company": "DuckDuckGo",
+    "companyDomain": "duckduckgo.com",
+    "role": "Staff Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/383f45a9-d8d0-47f8-9706-b5b1b6ff7b33?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A383f45a9-d8d0-47f8-9706-b5b1b6ff7b33",
+    "location": "🌐 Remote (Canada, UK, Slovakia +28)",
+    "locations": [
+      "Slovakia",
+      "Spain",
+      "Czechia",
+      "Switzerland",
+      "Estonia",
+      "Singapore",
+      "Slovenia",
+      "Mexico",
+      "Portugal",
+      "US",
+      "Israel",
+      "Kyrgyzstan",
+      "Bulgaria",
+      "Austria",
+      "Iceland",
+      "Croatia",
+      "Hungary",
+      "Ireland",
+      "Canada",
+      "South Africa",
+      "Brazil",
+      "Mauritius",
+      "UK",
+      "Romania",
+      "Cyprus",
+      "Malta",
+      "Latvia",
+      "Argentina",
+      "Bosnia & Herzegovina",
+      "Poland",
+      "Uruguay"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_science_analytics",
+    "level": "staff",
+    "skills": [
+      "deploying ML in production",
+      "developing NLP solutions",
+      "AI-assisted development",
+      "advanced SQL and query optimization"
+    ],
+    "posted": "2026-10-28T13:26:47.777Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:8113a75a-c085-4119-8687-e2fec07f4bdd",
     "companyId": "company_7a1d1881f4cfdac94b600334accc4338",
     "company": "Zip",
@@ -6199,6 +7433,50 @@
     ]
   },
   {
+    "dedupeKey": "job:1349ffb4-8097-4fa6-bec0-d03c526a7110",
+    "companyId": "company_193f7117eda260a333beca9821d84ca8",
+    "company": "Tiger Analytics",
+    "companyDomain": "tigeranalytics.com",
+    "role": "Lead Data Scientist - Pharma Commercial Analytics",
+    "applyUrl": "https://www.landed.jobs/jobs/1349ffb4-8097-4fa6-bec0-d03c526a7110?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A1349ffb4-8097-4fa6-bec0-d03c526a7110",
+    "location": "Jersey City, NJ · New York City, NY",
+    "locations": [
+      "Jersey City, NJ",
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "staff",
+    "skills": [],
+    "posted": "2026-10-28T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:37675fd8-a4f1-4968-a9eb-a92c511d4b1d",
+    "companyId": "company_7f10f78b0e70b7d8a5bef7944e100fa4",
+    "company": "Fractal Analytics",
+    "companyDomain": "fractal.ai",
+    "role": "Principal Data Scientist (Tech/Media/Entertainment)",
+    "applyUrl": "https://www.landed.jobs/jobs/37675fd8-a4f1-4968-a9eb-a92c511d4b1d?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A37675fd8-a4f1-4968-a9eb-a92c511d4b1d",
+    "location": "California, CA",
+    "locations": [
+      "California, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "principal",
+    "skills": [],
+    "posted": "2026-10-28T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$1.5B valuation",
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:3fe8ed09-4846-42e5-baf1-51a376bcdde9",
     "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
     "company": "Ford",
@@ -6242,6 +7520,64 @@
       "TrueUp Power 50",
       "$403B valuation"
     ]
+  },
+  {
+    "dedupeKey": "job:dda829eb-f0dd-43c7-8513-cfde1724db02",
+    "companyId": "company_639fed44829947b1afad3ff671e216be",
+    "company": "BitSight",
+    "companyDomain": "bitsight.com",
+    "role": "Staff Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/dda829eb-f0dd-43c7-8513-cfde1724db02?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Adda829eb-f0dd-43c7-8513-cfde1724db02",
+    "location": "Boston, MA",
+    "locations": [
+      "Boston, MA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "staff",
+    "skills": [
+      "Git",
+      "Python/R",
+      "SQL",
+      "Spark/Hadoop",
+      "AWS",
+      "machine learning",
+      "predictive modeling",
+      "statistical analysis",
+      "model validation",
+      "data visualization",
+      "Claude Code",
+      "GitHub Copilot"
+    ],
+    "posted": "2026-10-28T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:e8b8fbdd-3ee8-44d2-94d2-44832d54184e",
+    "companyId": "company_193f7117eda260a333beca9821d84ca8",
+    "company": "Tiger Analytics",
+    "companyDomain": "tigeranalytics.com",
+    "role": "Principal Data Scientist - Pharma Commercial Analytics",
+    "applyUrl": "https://www.landed.jobs/jobs/e8b8fbdd-3ee8-44d2-94d2-44832d54184e?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Ae8b8fbdd-3ee8-44d2-94d2-44832d54184e",
+    "location": "Princeton, NJ",
+    "locations": [
+      "Princeton, NJ"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "principal",
+    "skills": [
+      "Python",
+      "SQL",
+      "Snowflake",
+      "Databricks"
+    ],
+    "posted": "2026-10-28T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
     "dedupeKey": "job:f3630bb1-0d67-41b5-a3c6-507d7dc3c991",
@@ -6497,6 +7833,35 @@
     ]
   },
   {
+    "dedupeKey": "job:8af20c0f-c447-4791-a176-188aab3105dc",
+    "companyId": "company_261d62a93c00295d7b25a2d7b7048f26",
+    "company": "SCAN",
+    "companyDomain": "thescangroup.org",
+    "role": "Health Plan Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/8af20c0f-c447-4791-a176-188aab3105dc?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A8af20c0f-c447-4791-a176-188aab3105dc",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_science_analytics",
+    "level": "mid",
+    "skills": [
+      "SQL",
+      "Python",
+      "Snowflake",
+      "Databricks",
+      "Power BI",
+      "LLM",
+      "RAG",
+      "vector databases"
+    ],
+    "posted": "2026-10-27T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:b6d6ec45-92f6-4f5d-a590-6bd19b88373f",
     "companyId": "company_62d1417dc75c6e37214693403dfdfdaa",
     "company": "DataVisor",
@@ -6524,6 +7889,37 @@
     "companyTier": "C",
     "companyBadges": [
       "Series C"
+    ]
+  },
+  {
+    "dedupeKey": "job:bd0c8b87-f447-4415-bc4c-4e085e22efe3",
+    "companyId": "company_adf934c7126cde9a756695d296f8bbec",
+    "company": "eBay",
+    "companyDomain": "ebay.com",
+    "role": "SEO Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/bd0c8b87-f447-4415-bc4c-4e085e22efe3?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Abd0c8b87-f447-4415-bc4c-4e085e22efe3",
+    "location": "San Jose, CA",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [
+      "SQL",
+      "Python",
+      "R",
+      "statistical methods",
+      "experimentation",
+      "machine learning",
+      "predictive modeling"
+    ],
+    "posted": "2026-10-27T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "$50.6B valuation",
+      "Public"
     ]
   },
   {
@@ -6639,1705 +8035,5 @@
     "companyBadges": [
       "Public"
     ]
-  },
-  {
-    "dedupeKey": "job:e75749c5-cf0d-40c1-b2fe-72b31bd8fa02",
-    "companyId": "company_caaadc4270fefd720e7843b0478e03a8",
-    "company": "TripleLift",
-    "companyDomain": "triplelift.com",
-    "role": "Senior Data Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/e75749c5-cf0d-40c1-b2fe-72b31bd8fa02?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Ae75749c5-cf0d-40c1-b2fe-72b31bd8fa02",
-    "location": "Toronto, Canada +3",
-    "locations": [
-      "Toronto, Canada",
-      "New York City, NY",
-      "Pune, India",
-      "Zürich, Switzerland"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "Spark",
-      "Airflow",
-      "Databricks",
-      "ONNX",
-      "Docker",
-      "TensorFlow",
-      "PyTorch",
-      "Prometheus"
-    ],
-    "posted": "2026-10-26T13:14:10.000Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "$1.4B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:3032ea03-8ae0-4557-8085-f92d57009f7f",
-    "companyId": "company_caaadc4270fefd720e7843b0478e03a8",
-    "company": "TripleLift",
-    "companyDomain": "triplelift.com",
-    "role": "Senior Data Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/3032ea03-8ae0-4557-8085-f92d57009f7f?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A3032ea03-8ae0-4557-8085-f92d57009f7f",
-    "location": "New York City, NY +3",
-    "locations": [
-      "New York City, NY",
-      "Pune, India",
-      "Toronto, Canada",
-      "Zürich, Switzerland"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "Spark",
-      "Airflow",
-      "Databricks",
-      "ONNX",
-      "Docker",
-      "TensorFlow",
-      "PyTorch",
-      "Prometheus"
-    ],
-    "posted": "2026-10-26T13:12:26.000Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "$1.4B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:f2fa2fe7-0b12-4e2b-b236-4a198cb993c0",
-    "companyId": "company_10fc6714415fa2e42d6dea23898d4910",
-    "company": "RealPage",
-    "companyDomain": "realpage.com",
-    "role": "Senior Data Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/f2fa2fe7-0b12-4e2b-b236-4a198cb993c0?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Af2fa2fe7-0b12-4e2b-b236-4a198cb993c0",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Remote, TX, US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "LLM-based application design",
-      "RAG architectures",
-      "vector databases",
-      "AI observability",
-      "monitoring",
-      "evaluation frameworks",
-      "prompt design",
-      "RAG pipelines",
-      "LLM fine tuning",
-      "SFT",
-      "PEFT/LoRA",
-      "distillation"
-    ],
-    "posted": "2026-10-26T04:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "TrueUp Real Estate Tech 50",
-      "$9.6B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:dd42fd69-cbf8-4ded-bd50-04e323735d18",
-    "companyId": "company_626697f0f66c3e98fc4f2d16874d9c9d",
-    "company": "Tempus Labs",
-    "companyDomain": "tempus.com",
-    "role": "Sr. Data Scientist, Outcomes Research",
-    "applyUrl": "https://www.landed.jobs/jobs/dd42fd69-cbf8-4ded-bd50-04e323735d18?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Add42fd69-cbf8-4ded-bd50-04e323735d18",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Chicago, IL",
-      "Boston, MA",
-      "Redwood City, CA",
-      "New York City, NY"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "R",
-      "SQL",
-      "time-to-event analysis",
-      "survival methodologies",
-      "version control",
-      "Git",
-      "software testing or validation processes",
-      "feature engineering",
-      "performance assessment"
-    ],
-    "posted": "2026-10-26T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp HealthTech 50",
-      "$7.9B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:a6f3da0f-385e-4aa0-99ce-a1d9887e4783",
-    "companyId": "company_76a48ee080e75768809e9ed81cac7bb5",
-    "company": "Axle",
-    "companyDomain": "axle.insure",
-    "role": "Data Scientist Fellow — AI/ML",
-    "applyUrl": "https://www.landed.jobs/jobs/a6f3da0f-385e-4aa0-99ce-a1d9887e4783?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Aa6f3da0f-385e-4aa0-99ce-a1d9887e4783",
-    "location": "Bethesda, MD",
-    "locations": [
-      "Bethesda, MD"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "R",
-      "TensorFlow",
-      "PyTorch",
-      "scikit-learn",
-      "deep learning approaches"
-    ],
-    "posted": "2026-10-24T01:13:02.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "YC S22",
-      "Seed"
-    ]
-  },
-  {
-    "dedupeKey": "job:c85c83da-c0f3-4686-bd54-50f01f97976c",
-    "companyId": "company_76a48ee080e75768809e9ed81cac7bb5",
-    "company": "Axle",
-    "companyDomain": "axle.insure",
-    "role": "Data Scientist Fellow — Multi-Omics Analysis",
-    "applyUrl": "https://www.landed.jobs/jobs/c85c83da-c0f3-4686-bd54-50f01f97976c?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Ac85c83da-c0f3-4686-bd54-50f01f97976c",
-    "location": "Bethesda, MD",
-    "locations": [
-      "Bethesda, MD"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "R",
-      "Python",
-      "Seurat",
-      "Scanpy",
-      "statistical analysis",
-      "data visualization",
-      "machine learning approaches",
-      "pathway analysis tools",
-      "high-performance computing environments",
-      "version control systems"
-    ],
-    "posted": "2026-10-24T01:07:52.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "YC S22",
-      "Seed"
-    ]
-  },
-  {
-    "dedupeKey": "job:b53b6251-ebc8-4d2a-bce3-8c39be5ba68d",
-    "companyId": "company_1c981def6d6ed2f1d4b7e4f4f61350c2",
-    "company": "AECOM",
-    "companyDomain": "aecom.com",
-    "role": "Principal Power Systems Data Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/b53b6251-ebc8-4d2a-bce3-8c39be5ba68d?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Ab53b6251-ebc8-4d2a-bce3-8c39be5ba68d",
-    "location": "Chicago, IL",
-    "locations": [
-      "Chicago, IL"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "principal",
-    "skills": [
-      "advanced analytics",
-      "statistical modeling",
-      "machine learning",
-      "artificial intelligence techniques",
-      "forecasting models",
-      "optimization algorithms",
-      "scenario analyses",
-      "Power BI",
-      "Tableau",
-      "cloud-based analytics environments",
-      "big data platforms",
-      "data engineering pipelines"
-    ],
-    "posted": "2026-10-23T16:38:28.995Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:a3724d2f-8948-497c-bd99-4a6d94bcaf55",
-    "companyId": "company_60247b7ec0a44b2ba8de76451429b35a",
-    "company": "Enova International",
-    "companyDomain": "enova.com",
-    "role": "Data Scientist - Portfolio Consumer (Hybrid)",
-    "applyUrl": "https://www.landed.jobs/jobs/a3724d2f-8948-497c-bd99-4a6d94bcaf55?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Aa3724d2f-8948-497c-bd99-4a6d94bcaf55",
-    "location": "Chicago, IL",
-    "locations": [
-      "Chicago, IL"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "mid",
-    "skills": [
-      "Python",
-      "SQL",
-      "applied statistical methods",
-      "machine learning models"
-    ],
-    "posted": "2026-10-23T15:54:55.000Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:56ee5601-ce5b-402b-a3e5-d5c6717a88bc",
-    "companyId": "company_dcda033adc01f12f35ba3c11ad07417d",
-    "company": "Peloton Interactive",
-    "companyDomain": "onepeloton.com",
-    "role": "Sr. Data Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/56ee5601-ce5b-402b-a3e5-d5c6717a88bc?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A56ee5601-ce5b-402b-a3e5-d5c6717a88bc",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "Marketing Mix Modeling (MMM)",
-      "statistical programming",
-      "Python",
-      "R",
-      "response/saturation curves",
-      "marketing budget optimization",
-      "scenario-planning",
-      "Java",
-      "Tableau"
-    ],
-    "posted": "2026-10-23T15:46:49.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$2.8B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:52f264f6-5dab-4264-a788-c4ceecbf30c7",
-    "companyId": "company_c264aa5eef1141e65d11cdc9f4a3d22a",
-    "company": "Thatch",
-    "companyDomain": "thatch.ai",
-    "role": "Data Scientist: Product",
-    "applyUrl": "https://www.landed.jobs/jobs/52f264f6-5dab-4264-a788-c4ceecbf30c7?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A52f264f6-5dab-4264-a788-c4ceecbf30c7",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Austin, TX",
-      "New York City, NY",
-      "San Francisco, CA",
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_science_analytics",
-    "level": "mid",
-    "skills": [
-      "SQL",
-      "dbt",
-      "Python",
-      "Snowflake",
-      "BI or visualization tools"
-    ],
-    "posted": "2026-10-23T14:43:50.000Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series B"
-    ]
-  },
-  {
-    "dedupeKey": "job:7b6551bf-8eaa-4645-ada8-a9764cbd2a02",
-    "companyId": "company_f639b32d415748eb55e46cee653acd2d",
-    "company": "The Aerospace Corporation",
-    "companyDomain": "aerospace.org",
-    "role": "Senior Data Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/7b6551bf-8eaa-4645-ada8-a9764cbd2a02?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A7b6551bf-8eaa-4645-ada8-a9764cbd2a02",
-    "location": "El Segundo, CA · Chantilly, VA",
-    "locations": [
-      "El Segundo, CA",
-      "Chantilly, VA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "Apache Airflow",
-      "Spark",
-      "Kafka",
-      "AWS",
-      "Azure",
-      "GCP",
-      "AWS SageMaker",
-      "Azure ML",
-      "Google Vertex AI",
-      "MLOps practices",
-      "CI/CD pipelines for machine learning"
-    ],
-    "posted": "2026-10-23T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:890c3dd7-93cf-4bd0-82b6-29c5a8bbe033",
-    "companyId": "company_0066d424c369cc03d95c3257235e004e",
-    "company": "Chime",
-    "companyDomain": "chime.com",
-    "role": "Staff Data Scientist, Marketing Analytics",
-    "applyUrl": "https://www.landed.jobs/jobs/890c3dd7-93cf-4bd0-82b6-29c5a8bbe033?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A890c3dd7-93cf-4bd0-82b6-29c5a8bbe033",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "staff",
-    "skills": [
-      "SQL",
-      "Snowflake",
-      "Marketing Mix Model",
-      "causal inference"
-    ],
-    "posted": "2026-10-22T22:27:19.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$8.8B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:6d5b2438-086e-43a5-b1e0-c4c27f5ca5c2",
-    "companyId": "company_e7e74b86b64f724de70a4dde0ebb6533",
-    "company": "Blue Shield of California",
-    "companyDomain": "blueshieldca.com",
-    "role": "Data Scientist, Consultant",
-    "applyUrl": "https://www.landed.jobs/jobs/6d5b2438-086e-43a5-b1e0-c4c27f5ca5c2?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A6d5b2438-086e-43a5-b1e0-c4c27f5ca5c2",
-    "location": "Oakland, CA",
-    "locations": [
-      "Oakland, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "machine learning",
-      "statistical analysis",
-      "generative AI",
-      "applied AI",
-      "LLM-powered applications",
-      "AI agents and copilots",
-      "retrieval-augmented generation (RAG)",
-      "search",
-      "statistical models",
-      "AI-enabled automation"
-    ],
-    "posted": "2026-10-22T18:19:56.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:5385e55e-7502-43c0-abc6-61978afe4468",
-    "companyId": "company_226a24c1607086b96a839715378894e7",
-    "company": "Lyft",
-    "companyDomain": "lyft.com",
-    "role": "Data Scientist, Algorithms - Pricing - Rider Engagement",
-    "applyUrl": "https://www.landed.jobs/jobs/5385e55e-7502-43c0-abc6-61978afe4468?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A5385e55e-7502-43c0-abc6-61978afe4468",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "mid",
-    "skills": [
-      "Python",
-      "machine learning models",
-      "optimization models",
-      "statistical models",
-      "experiments",
-      "querying",
-      "aggregation",
-      "visualization"
-    ],
-    "posted": "2026-10-22T17:34:34.854Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$6B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:b6e2bc78-6877-4f7d-9438-7461e0a34236",
-    "companyId": "company_226a24c1607086b96a839715378894e7",
-    "company": "Lyft",
-    "companyDomain": "lyft.com",
-    "role": "Data Scientist, Algorithms - Pricing - Rider Engagement",
-    "applyUrl": "https://www.landed.jobs/jobs/b6e2bc78-6877-4f7d-9438-7461e0a34236?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Ab6e2bc78-6877-4f7d-9438-7461e0a34236",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "mid",
-    "skills": [
-      "statistical, machine learning, or optimization models",
-      "querying, aggregation, analysis, and visualization"
-    ],
-    "posted": "2026-10-22T17:34:34.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$6B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:db919ebc-eabb-4428-9265-e0d0bd76b600",
-    "companyId": "company_b2466397b0dfe84829f13c0ebe4b9ab8",
-    "company": "MoonPay",
-    "companyDomain": "moonpay.com",
-    "role": "Pricing Data Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/db919ebc-eabb-4428-9265-e0d0bd76b600?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Adb919ebc-eabb-4428-9265-e0d0bd76b600",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_science_analytics",
-    "level": "staff",
-    "skills": [
-      "pricing",
-      "monetization",
-      "commercial analytics",
-      "tiering",
-      "bundling",
-      "volume discounts",
-      "take-rate models"
-    ],
-    "posted": "2026-10-22T13:47:22.032Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Crypto 50",
-      "$3.4B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:6a8e4e98-aa59-41fe-9668-000aeff9bfa8",
-    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
-    "company": "OpenAI",
-    "companyDomain": "openai.com",
-    "role": "Machine Learning Data Scientist - Consumer Forecasting",
-    "applyUrl": "https://www.landed.jobs/jobs/6a8e4e98-aa59-41fe-9668-000aeff9bfa8?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A6a8e4e98-aa59-41fe-9668-000aeff9bfa8",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "forecasting",
-      "predictive modeling",
-      "model monitoring",
-      "debugging",
-      "TimeGPT",
-      "large language model extensions",
-      "causal forecasting",
-      "hybrid approaches",
-      "agentic decision support systems"
-    ],
-    "posted": "2026-10-22T01:05:58.052Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$852B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:20eb9b9a-cce7-4c4c-b44d-8174701dd6dd",
-    "companyId": "company_21acd1536488d006cb4a294ba99f668b",
-    "company": "AAA Club Alliance",
-    "companyDomain": "aaa.com",
-    "role": "Data Scientist 1",
-    "applyUrl": "https://www.landed.jobs/jobs/20eb9b9a-cce7-4c4c-b44d-8174701dd6dd?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A20eb9b9a-cce7-4c4c-b44d-8174701dd6dd",
-    "location": "Coppell, TX",
-    "locations": [
-      "Coppell, TX"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "entry",
-    "skills": [
-      "SQL",
-      "Python",
-      "R",
-      "Tableau"
-    ],
-    "posted": "2026-10-22T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:ff9e534f-e0c5-4e6b-b9f4-1107db4d92f9",
-    "companyId": "company_90ce957778d13b453b7416c943e1720b",
-    "company": "Reddit, Inc.",
-    "companyDomain": "reddit.com",
-    "role": "Senior Data Scientist, Safety Enforcement",
-    "applyUrl": "https://www.landed.jobs/jobs/ff9e534f-e0c5-4e6b-b9f4-1107db4d92f9?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Aff9e534f-e0c5-4e6b-b9f4-1107db4d92f9",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "data science",
-      "applied science",
-      "statistics",
-      "computer science",
-      "operations research",
-      "machine learning",
-      "language models",
-      "graph or network analysis",
-      "NLP",
-      "embeddings",
-      "weak supervision",
-      "human-in-the-loop evaluation"
-    ],
-    "posted": "2026-10-21T23:07:25.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Digital Media 50",
-      "$27.1B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:f57f4563-c463-4bc0-87a0-f5f94d9535d1",
-    "companyId": "company_da9b1fd3b0d9e3b76a083a537958ef51",
-    "company": "Epic Games",
-    "companyDomain": "epicgames.com",
-    "role": "Senior Data Scientist, Transparency & Regulatory",
-    "applyUrl": "https://www.landed.jobs/jobs/f57f4563-c463-4bc0-87a0-f5f94d9535d1?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Af57f4563-c463-4bc0-87a0-f5f94d9535d1",
-    "location": "Cary, NC",
-    "locations": [
-      "Cary, NC"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "SQL",
-      "Python",
-      "Spark",
-      "Databricks",
-      "data visualization",
-      "GitHub",
-      "Airflow"
-    ],
-    "posted": "2026-10-21T20:00:11.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$22.5B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:bbf23865-19ab-46d8-8870-ad37e423008d",
-    "companyId": "company_da9b1fd3b0d9e3b76a083a537958ef51",
-    "company": "Epic Games",
-    "companyDomain": "epicgames.com",
-    "role": "Senior Data Scientist, Transparency & Regulatory",
-    "applyUrl": "https://www.landed.jobs/jobs/bbf23865-19ab-46d8-8870-ad37e423008d?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Abbf23865-19ab-46d8-8870-ad37e423008d",
-    "location": "Cary, NC",
-    "locations": [
-      "Cary, NC"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "SQL",
-      "Python",
-      "Spark",
-      "Databricks",
-      "data visualization",
-      "GitHub",
-      "Airflow",
-      "Al tools"
-    ],
-    "posted": "2026-10-21T20:00:09.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$22.5B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:1018af92-d9a3-471a-923a-fa2cbe2337a2",
-    "companyId": "company_fedad70b6a8574fd28817026999a476c",
-    "company": "Formation Bio",
-    "companyDomain": "formation.bio",
-    "role": "Data Scientist, Medical Imaging (Open Level)",
-    "applyUrl": "https://www.landed.jobs/jobs/1018af92-d9a3-471a-923a-fa2cbe2337a2?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A1018af92-d9a3-471a-923a-fa2cbe2337a2",
-    "location": "Boston, MA · New York City, NY",
-    "locations": [
-      "Boston, MA",
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "deep learning",
-      "computer vision",
-      "Python",
-      "PyTorch/TensorFlow",
-      "DICOM standards",
-      "medical imaging libraries",
-      "MRI",
-      "X-ray"
-    ],
-    "posted": "2026-10-21T19:53:16.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$1B valuation",
-      "Series D"
-    ]
-  },
-  {
-    "dedupeKey": "job:79ffaabf-d2ac-4a8a-a39e-6d0a258b644e",
-    "companyId": "company_fedad70b6a8574fd28817026999a476c",
-    "company": "Formation Bio",
-    "companyDomain": "formation.bio",
-    "role": "Data Scientist (Open Level)",
-    "applyUrl": "https://www.landed.jobs/jobs/79ffaabf-d2ac-4a8a-a39e-6d0a258b644e?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A79ffaabf-d2ac-4a8a-a39e-6d0a258b644e",
-    "location": "Boston, MA · New York City, NY",
-    "locations": [
-      "Boston, MA",
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "machine learning",
-      "deep learning",
-      "large language models (LLM)",
-      "cloud computing",
-      "tabular and/or graph databases"
-    ],
-    "posted": "2026-10-21T19:52:16.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$1B valuation",
-      "Series D"
-    ]
-  },
-  {
-    "dedupeKey": "job:5f9192fd-4bea-4d0d-9f9c-8e38950b6052",
-    "companyId": "company_3abd12ebda1ff31c2c3d6b0fa3f219a3",
-    "company": "Fetch",
-    "companyDomain": "fetch.com",
-    "role": "Staff Data Scientist - Data Products",
-    "applyUrl": "https://www.landed.jobs/jobs/5f9192fd-4bea-4d0d-9f9c-8e38950b6052?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A5f9192fd-4bea-4d0d-9f9c-8e38950b6052",
-    "location": "🌐 Remote (US, Canada)",
-    "locations": [
-      "Canada"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_science_analytics",
-    "level": "staff",
-    "skills": [
-      "Python",
-      "SQL",
-      "Snowflake",
-      "dbt",
-      "predictive modeling",
-      "relevance and ranking systems"
-    ],
-    "posted": "2026-10-21T19:47:00.598Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$2.5B valuation",
-      "Series E"
-    ]
-  },
-  {
-    "dedupeKey": "job:836a63bb-f8b6-4ba5-b140-09e8de2aef53",
-    "companyId": "company_3abd12ebda1ff31c2c3d6b0fa3f219a3",
-    "company": "Fetch",
-    "companyDomain": "fetch.com",
-    "role": "Senior Data Scientist II - Core & Agentic Automation",
-    "applyUrl": "https://www.landed.jobs/jobs/836a63bb-f8b6-4ba5-b140-09e8de2aef53?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A836a63bb-f8b6-4ba5-b140-09e8de2aef53",
-    "location": "🌐 Remote (US, Canada)",
-    "locations": [
-      "Canada"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "SQL",
-      "Python",
-      "statistics",
-      "causal inference",
-      "forecasting",
-      "agentic automation",
-      "experimentation platforms"
-    ],
-    "posted": "2026-10-21T19:41:17.552Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$2.5B valuation",
-      "Series E"
-    ]
-  },
-  {
-    "dedupeKey": "job:0ba93461-e088-41fd-92f4-1ecc093a384d",
-    "companyId": "company_3abd12ebda1ff31c2c3d6b0fa3f219a3",
-    "company": "Fetch",
-    "companyDomain": "fetch.com",
-    "role": "Senior Data Scientist I - Core",
-    "applyUrl": "https://www.landed.jobs/jobs/0ba93461-e088-41fd-92f4-1ecc093a384d?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A0ba93461-e088-41fd-92f4-1ecc093a384d",
-    "location": "🌐 Remote (US, Canada)",
-    "locations": [
-      "Canada"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "SQL",
-      "Python",
-      "statistics",
-      "causal inference",
-      "forecasting",
-      "ML modeling",
-      "regression",
-      "causal inference methodology",
-      "graph models"
-    ],
-    "posted": "2026-10-21T18:56:37.502Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$2.5B valuation",
-      "Series E"
-    ]
-  },
-  {
-    "dedupeKey": "job:9fa1e8ae-b68e-47cc-833b-b00553a71dcc",
-    "companyId": "company_3abd12ebda1ff31c2c3d6b0fa3f219a3",
-    "company": "Fetch",
-    "companyDomain": "fetch.com",
-    "role": "Senior Data Scientist I - Growth & Engagement",
-    "applyUrl": "https://www.landed.jobs/jobs/9fa1e8ae-b68e-47cc-833b-b00553a71dcc?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A9fa1e8ae-b68e-47cc-833b-b00553a71dcc",
-    "location": "🌐 Remote (US, Canada)",
-    "locations": [
-      "Canada"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "experiment design",
-      "power analysis",
-      "predictive models",
-      "Snowflake",
-      "dbt",
-      "Airflow",
-      "Spark"
-    ],
-    "posted": "2026-10-21T18:44:05.735Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$2.5B valuation",
-      "Series E"
-    ]
-  },
-  {
-    "dedupeKey": "job:c1aa9c53-0f6d-453c-a16c-29a526021e18",
-    "companyId": "company_362c502e3f78ef3f97bb3f2c78b60bd2",
-    "company": "Metropolis Technologies",
-    "companyDomain": "metropolis.io",
-    "role": "Senior Data Scientist, Growth Marketing",
-    "applyUrl": "https://www.landed.jobs/jobs/c1aa9c53-0f6d-453c-a16c-29a526021e18?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Ac1aa9c53-0f6d-453c-a16c-29a526021e18",
-    "location": "Seattle, WA +4",
-    "locations": [
-      "Seattle, WA",
-      "Chicago, IL",
-      "Los Angeles, CA",
-      "Nashville, TN",
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "multi-touch attribution systems",
-      "modeling customer lifetime value (LTV)",
-      "designing rigorous marketing experiments",
-      "event tracking requirements",
-      "scalable growth data pipelines",
-      "automated executive dashboards",
-      "A/B testing",
-      "geo-testing",
-      "synthetic controls",
-      "media mix modeling",
-      "AI tools",
-      "AWS S3"
-    ],
-    "posted": "2026-10-21T18:11:16.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$5B valuation",
-      "Series D"
-    ]
-  },
-  {
-    "dedupeKey": "job:029579c9-fd4e-4031-98ba-13bb3d060e35",
-    "companyId": "company_362c502e3f78ef3f97bb3f2c78b60bd2",
-    "company": "Metropolis Technologies",
-    "companyDomain": "metropolis.io",
-    "role": "Senior Data Scientist, Growth Marketing",
-    "applyUrl": "https://www.landed.jobs/jobs/029579c9-fd4e-4031-98ba-13bb3d060e35?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A029579c9-fd4e-4031-98ba-13bb3d060e35",
-    "location": "New York City, NY +4",
-    "locations": [
-      "New York City, NY",
-      "Chicago, IL",
-      "Los Angeles, CA",
-      "Nashville, TN",
-      "Seattle, WA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "multi-touch attribution systems",
-      "modeling customer lifetime value (LTV)",
-      "designing rigorous marketing experiments",
-      "event tracking requirements",
-      "scalable growth data pipelines",
-      "automated executive dashboards",
-      "A/B testing",
-      "geo-testing",
-      "synthetic controls",
-      "media mix modeling",
-      "AI tools",
-      "AWS S3"
-    ],
-    "posted": "2026-10-21T18:11:14.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$5B valuation",
-      "Series D"
-    ]
-  },
-  {
-    "dedupeKey": "job:810219e9-b2f3-4a83-bfe6-6e8190fbac5f",
-    "companyId": "company_362c502e3f78ef3f97bb3f2c78b60bd2",
-    "company": "Metropolis Technologies",
-    "companyDomain": "metropolis.io",
-    "role": "Senior Data Scientist, Growth Marketing",
-    "applyUrl": "https://www.landed.jobs/jobs/810219e9-b2f3-4a83-bfe6-6e8190fbac5f?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A810219e9-b2f3-4a83-bfe6-6e8190fbac5f",
-    "location": "Chicago, IL +4",
-    "locations": [
-      "Chicago, IL",
-      "Los Angeles, CA",
-      "Nashville, TN",
-      "New York City, NY",
-      "Seattle, WA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "multi-touch attribution systems",
-      "modeling customer lifetime value (LTV)",
-      "A/B testing",
-      "geo-testing",
-      "synthetic controls",
-      "media mix modeling",
-      "AWS S3",
-      "SageMaker",
-      "Airflow",
-      "Snowflake",
-      "dbt",
-      "Looker"
-    ],
-    "posted": "2026-10-21T18:11:12.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$5B valuation",
-      "Series D"
-    ]
-  },
-  {
-    "dedupeKey": "job:276dcf92-40f7-442f-8424-d65f5f7ed12c",
-    "companyId": "company_362c502e3f78ef3f97bb3f2c78b60bd2",
-    "company": "Metropolis Technologies",
-    "companyDomain": "metropolis.io",
-    "role": "Senior Data Scientist, Growth Marketing",
-    "applyUrl": "https://www.landed.jobs/jobs/276dcf92-40f7-442f-8424-d65f5f7ed12c?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A276dcf92-40f7-442f-8424-d65f5f7ed12c",
-    "location": "Los Angeles, CA +4",
-    "locations": [
-      "Los Angeles, CA",
-      "Chicago, IL",
-      "Nashville, TN",
-      "New York City, NY",
-      "Seattle, WA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "multi-touch attribution systems",
-      "modeling customer lifetime value (LTV)",
-      "A/B testing",
-      "geo-testing",
-      "synthetic controls",
-      "media mix modeling",
-      "AWS S3",
-      "SageMaker",
-      "Airflow",
-      "Snowflake",
-      "dbt",
-      "Looker"
-    ],
-    "posted": "2026-10-21T18:11:10.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$5B valuation",
-      "Series D"
-    ]
-  },
-  {
-    "dedupeKey": "job:30432ed9-cdef-4894-a50f-bb7fc8a5d9ea",
-    "companyId": "company_68767e82c4962622286a0532b62808a3",
-    "company": "Zoox",
-    "companyDomain": "zoox.com",
-    "role": "Data Scientist, Fleet Orchestration Algorithms",
-    "applyUrl": "https://www.landed.jobs/jobs/30432ed9-cdef-4894-a50f-bb7fc8a5d9ea?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A30432ed9-cdef-4894-a50f-bb7fc8a5d9ea",
-    "location": "Foster City, CA",
-    "locations": [
-      "Foster City, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "C++",
-      "Rust"
-    ],
-    "posted": "2026-10-21T16:43:36.098Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:0bb6b249-db18-4d28-930e-8e3d86f61d9e",
-    "companyId": "company_3abd12ebda1ff31c2c3d6b0fa3f219a3",
-    "company": "Fetch",
-    "companyDomain": "fetch.com",
-    "role": "Senior Data Scientist I, Growth & Engagement",
-    "applyUrl": "https://www.landed.jobs/jobs/0bb6b249-db18-4d28-930e-8e3d86f61d9e?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A0bb6b249-db18-4d28-930e-8e3d86f61d9e",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "experiment design",
-      "power analysis",
-      "predictive models",
-      "Snowflake",
-      "dbt",
-      "Airflow",
-      "Spark"
-    ],
-    "posted": "2026-10-21T14:23:57.056Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$2.5B valuation",
-      "Series E"
-    ]
-  },
-  {
-    "dedupeKey": "job:d38636ef-72e9-40e8-9608-ea97f069cd4d",
-    "companyId": "company_90ce957778d13b453b7416c943e1720b",
-    "company": "Reddit, Inc.",
-    "companyDomain": "reddit.com",
-    "role": "Principal Data Scientist, User Ecosystem",
-    "applyUrl": "https://www.landed.jobs/jobs/d38636ef-72e9-40e8-9608-ea97f069cd4d?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Ad38636ef-72e9-40e8-9608-ea97f069cd4d",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_science_analytics",
-    "level": "principal",
-    "skills": [
-      "machine learning",
-      "representation learning",
-      "sequential or contextual models",
-      "deep-learning frameworks",
-      "PyTorch",
-      "JAX",
-      "data science",
-      "statistics",
-      "experimentation",
-      "model design",
-      "validation"
-    ],
-    "posted": "2026-10-21T14:16:31.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Digital Media 50",
-      "$27.1B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:f0848e86-b826-4790-929a-8412dc53ec32",
-    "companyId": "company_9b192260b5b6c2bcefeca834e488f720",
-    "company": "Oscar Health",
-    "companyDomain": "hioscar.com",
-    "role": "Senior Data Scientist, Pharmacy",
-    "applyUrl": "https://www.landed.jobs/jobs/f0848e86-b826-4790-929a-8412dc53ec32?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Af0848e86-b826-4790-929a-8412dc53ec32",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "SQL",
-      "R",
-      "Python",
-      "statistical modeling",
-      "data processing/ETL pipeline building",
-      "AI/ML applications"
-    ],
-    "posted": "2026-10-21T14:05:48.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$9.4B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:18883f99-9486-40fa-b2d5-8b4071227459",
-    "companyId": "company_04e47ff348d9bf392ce20a36a081ff54",
-    "company": "BranchLab",
-    "companyDomain": "branchlab.com",
-    "role": "Senior Data Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/18883f99-9486-40fa-b2d5-8b4071227459?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A18883f99-9486-40fa-b2d5-8b4071227459",
-    "location": "Boulder, CO",
-    "locations": [
-      "Boulder, CO"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "SQL",
-      "statistics",
-      "experimental design",
-      "pyspark",
-      "AWS",
-      "github"
-    ],
-    "posted": "2026-10-21T12:16:36.421Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:3fd4b79f-2e9e-42aa-8189-f83b2064acfa",
-    "companyId": "company_c0df3da73ab6a4f316b6352d5ded4778",
-    "company": "HP",
-    "companyDomain": "hp.com",
-    "role": "Principal Data Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/3fd4b79f-2e9e-42aa-8189-f83b2064acfa?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A3fd4b79f-2e9e-42aa-8189-f83b2064acfa",
-    "location": "Austin, TX",
-    "locations": [
-      "Austin, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "principal",
-    "skills": [
-      "statistics",
-      "mathematics",
-      "algorithms",
-      "programming languages",
-      "Tensorflow/Keras",
-      "PyTorch",
-      "Spark MLlib",
-      "Scikit-Learn",
-      "deep learning",
-      "natural language generation (LLMs, Sentiment Analysis)",
-      "recommendation systems",
-      "computer vision"
-    ],
-    "posted": "2026-10-21T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$24.9B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:9363bcc2-036b-4528-b222-c68739309be8",
-    "companyId": "company_9d61174c99bfe8e347abf2cf62b6ad55",
-    "company": "Trane Technologies",
-    "companyDomain": "tranetechnologies.com",
-    "role": "Senior Data Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/9363bcc2-036b-4528-b222-c68739309be8?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A9363bcc2-036b-4528-b222-c68739309be8",
-    "location": "Minneapolis, MN",
-    "locations": [
-      "Minneapolis, MN"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "machine learning models",
-      "predictive and prescriptive maintenance",
-      "exploratory data analysis",
-      "hyperparameter tuning",
-      "Python",
-      "SQL",
-      "statistical inference",
-      "unsupervised machine learning",
-      "supervised machine learning",
-      "cross validation",
-      "cloud infrastructure",
-      "AWS"
-    ],
-    "posted": "2026-10-21T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:a17c5bee-973b-42d1-954c-919c7d8bd31c",
-    "companyId": "company_c5301e76ba94b735fdb1e7e0e508ef09",
-    "company": "Insulet Corporation",
-    "companyDomain": "insulet.com",
-    "role": "Principal Data Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/a17c5bee-973b-42d1-954c-919c7d8bd31c?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Aa17c5bee-973b-42d1-954c-919c7d8bd31c",
-    "location": "Massachusetts, MA",
-    "locations": [
-      "Massachusetts, MA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "principal",
-    "skills": [
-      "Databricks"
-    ],
-    "posted": "2026-10-21T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:f24e3e81-cd78-42fa-8b4b-cd2bd56e4f29",
-    "companyId": "company_c5301e76ba94b735fdb1e7e0e508ef09",
-    "company": "Insulet Corporation",
-    "companyDomain": "insulet.com",
-    "role": "Principal Data Scientist (Hybrid)",
-    "applyUrl": "https://www.landed.jobs/jobs/f24e3e81-cd78-42fa-8b4b-cd2bd56e4f29?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Af24e3e81-cd78-42fa-8b4b-cd2bd56e4f29",
-    "location": "Massachusetts, MA",
-    "locations": [
-      "Massachusetts, MA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "principal",
-    "skills": [
-      "Databricks"
-    ],
-    "posted": "2026-10-21T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:51df6b83-2408-4a51-924b-428a995207d7",
-    "companyId": "company_6c3ffd19416c099e8ed68d7011740c7a",
-    "company": "Lunar Solar Group",
-    "companyDomain": "lunarsolargroup.com",
-    "role": "Performance Marketing Data Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/51df6b83-2408-4a51-924b-428a995207d7?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A51df6b83-2408-4a51-924b-428a995207d7",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_science_analytics",
-    "level": "mid",
-    "skills": [
-      "Snowflake",
-      "BigQuery",
-      "Google Ads",
-      "Tableau",
-      "Looker"
-    ],
-    "posted": "2026-10-20T22:54:05.410Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:834fed6e-7b12-4e73-a595-93d7f42c8bbc",
-    "companyId": "company_e9a2288974ad69353a5c38e9e25e639e",
-    "company": "LendingTree",
-    "companyDomain": "lendingtree.com",
-    "role": "Senior Data Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/834fed6e-7b12-4e73-a595-93d7f42c8bbc?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A834fed6e-7b12-4e73-a595-93d7f42c8bbc",
-    "location": "Charlotte, NC",
-    "locations": [
-      "Charlotte, NC"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "SQL",
-      "Python",
-      "Pandas",
-      "NumPy",
-      "scikit-learn",
-      "TensorFlow",
-      "PyTorch",
-      "Spark ML",
-      "AWS",
-      "Azure",
-      "GCP"
-    ],
-    "posted": "2026-10-20T15:00:34.000Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "$450M valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:3f07f69b-c931-4802-9f22-1b5abaa8716d",
-    "companyId": "company_0b928ec0e19c94ae7ee6a28a7c3dede6",
-    "company": "Extend",
-    "companyDomain": "extend.com",
-    "role": "Senior Data Scientist, Revenue & Risk Analytics",
-    "applyUrl": "https://www.landed.jobs/jobs/3f07f69b-c931-4802-9f22-1b5abaa8716d?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A3f07f69b-c931-4802-9f22-1b5abaa8716d",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "AI-driven solutions",
-      "fraud detection",
-      "data analytics"
-    ],
-    "posted": "2026-10-20T14:46:15.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp E-Commerce 50",
-      "$1.4B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:f9c4fa10-075d-498f-bfa2-95344c9c5968",
-    "companyId": "company_ed758092ddabbc35ad0e08ed843f67c6",
-    "company": "LiveRamp",
-    "companyDomain": "liveramp.fr",
-    "role": "Principal Data Scientist, Analytics",
-    "applyUrl": "https://www.landed.jobs/jobs/f9c4fa10-075d-498f-bfa2-95344c9c5968?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Af9c4fa10-075d-498f-bfa2-95344c9c5968",
-    "location": "San Francisco, CA +2",
-    "locations": [
-      "San Francisco, CA",
-      "New York City, NY",
-      "Seattle, WA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "principal",
-    "skills": [
-      "Python",
-      "SQL",
-      "BigQuery",
-      "LLM models",
-      "dbt"
-    ],
-    "posted": "2026-10-20T00:43:25.655Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:057f76ef-063d-497d-9b72-534ba1382dfd",
-    "companyId": "company_d91d895a1410bab62944c6f4336ac218",
-    "company": "Snap",
-    "companyDomain": "snap.com",
-    "role": "Data Scientist, Level 4",
-    "applyUrl": "https://www.landed.jobs/jobs/057f76ef-063d-497d-9b72-534ba1382dfd?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A057f76ef-063d-497d-9b72-534ba1382dfd",
-    "location": "Los Angeles, CA +5",
-    "locations": [
-      "Los Angeles, CA",
-      "Seattle, WA",
-      "San Francisco, CA",
-      "Palo Alto, CA",
-      "New York City, NY",
-      "Bellevue, WA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "data modeling skills",
-      "SQL or similar big data querying languages",
-      "Python or R",
-      "machine learning and statistical analysis"
-    ],
-    "posted": "2026-10-20T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$7.9B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:2918a181-d30e-412f-a9f7-09d1625210d9",
-    "companyId": "company_626697f0f66c3e98fc4f2d16874d9c9d",
-    "company": "Tempus Labs",
-    "companyDomain": "tempus.com",
-    "role": "Data Scientist II, Real World Evidence, Life Sciences R&D",
-    "applyUrl": "https://www.landed.jobs/jobs/2918a181-d30e-412f-a9f7-09d1625210d9?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A2918a181-d30e-412f-a9f7-09d1625210d9",
-    "location": "Boston, MA +3",
-    "locations": [
-      "Boston, MA",
-      "Redwood City, CA",
-      "New York City, NY",
-      "Chicago, IL"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "mid",
-    "skills": [
-      "observational real-world healthcare data",
-      "time-to-event methodologies (survival analysis)",
-      "LLMs",
-      "agentic workflows",
-      "AWS",
-      "BigQuery",
-      "Google Cloud Platform (GCP)"
-    ],
-    "posted": "2026-10-20T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp HealthTech 50",
-      "$7.9B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:78fab000-d5e6-4e79-9c80-64915eb7bd81",
-    "companyId": "company_b1d7f2554adb5133febaa5eb6f043285",
-    "company": "Altamira Technologies Corporation",
-    "companyDomain": "altamiracorp.com",
-    "role": "Data Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/78fab000-d5e6-4e79-9c80-64915eb7bd81?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A78fab000-d5e6-4e79-9c80-64915eb7bd81",
-    "location": "Tampa, FL",
-    "locations": [
-      "Tampa, FL"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "",
-    "skills": [
-      "data mining",
-      "natural language programming",
-      "machine learning",
-      "programming",
-      "mathematical modeling",
-      "statistics",
-      "distributed SQL programming",
-      "Python",
-      "R"
-    ],
-    "posted": "2026-10-20T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:f88d0cd3-6ebe-4cb4-a7ba-32edb611e503",
-    "companyId": "company_626697f0f66c3e98fc4f2d16874d9c9d",
-    "company": "Tempus Labs",
-    "companyDomain": "tempus.com",
-    "role": "Senior Data Scientist I, Real World Evidence (RWE), Life Sciences R&D",
-    "applyUrl": "https://www.landed.jobs/jobs/f88d0cd3-6ebe-4cb4-a7ba-32edb611e503?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Af88d0cd3-6ebe-4cb4-a7ba-32edb611e503",
-    "location": "Boston, MA +3",
-    "locations": [
-      "Boston, MA",
-      "Redwood City, CA",
-      "New York City, NY",
-      "Chicago, IL"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "observational real-world healthcare data",
-      "time-to-event methodologies (survival analysis)",
-      "advanced statistical methods",
-      "LLMs",
-      "agentic workflows",
-      "code review"
-    ],
-    "posted": "2026-10-20T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp HealthTech 50",
-      "$7.9B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:5fb3ce16-655f-4346-ba88-9240f90fe211",
-    "companyId": "company_53193994ec9a9c6bb5c9f850d56b4cc5",
-    "company": "Airbnb",
-    "companyDomain": "airbnb.com",
-    "role": "Senior Data Scientist, People Analytics & Research",
-    "applyUrl": "https://www.landed.jobs/jobs/5fb3ce16-655f-4346-ba88-9240f90fe211?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A5fb3ce16-655f-4346-ba88-9240f90fe211",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "causal inference",
-      "quasi-experimental research design and analysis",
-      "statistical models",
-      "data science methodologies"
-    ],
-    "posted": "2026-10-19T18:59:06.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Marketplace 50",
-      "$89.9B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:d0709c12-87fc-405a-a3be-31aabef1453c",
-    "companyId": "company_5dbbf34304dfab4803760d0444c8ec29",
-    "company": "Calyxo",
-    "companyDomain": "calyxoinc.com",
-    "role": "Data Scientist (Biostatistics) - Remote, USA",
-    "applyUrl": "https://www.landed.jobs/jobs/d0709c12-87fc-405a-a3be-31aabef1453c?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3Ad0709c12-87fc-405a-a3be-31aabef1453c",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "natural language processing"
-    ],
-    "posted": "2026-10-19T17:13:16.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:84a930a5-c891-45e6-af79-91a2f49ef4e0",
-    "companyId": "company_afeaace04b48c29218ee873b4fecc677",
-    "company": "Booz Allen Hamilton",
-    "companyDomain": "boozallen.com",
-    "role": "Data Scientist, Mid",
-    "applyUrl": "https://www.landed.jobs/jobs/84a930a5-c891-45e6-af79-91a2f49ef4e0?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A84a930a5-c891-45e6-af79-91a2f49ef4e0",
-    "location": "Coronado, CA",
-    "locations": [
-      "Coronado, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "mid",
-    "skills": [
-      "Python",
-      "SQL",
-      "open-source machine-learning libraries",
-      "regression",
-      "clustering",
-      "decision trees",
-      "neural networks",
-      "PySpark",
-      "Databricks",
-      "Tableau",
-      "Power BI"
-    ],
-    "posted": "2026-10-19T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:8b600967-6761-4026-8963-72ae9a636ce0",
-    "companyId": "company_887c4433efad2c2e488eb916f1c8445d",
-    "company": "Amgen",
-    "companyDomain": "amgen.com",
-    "role": "Sr Data Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/8b600967-6761-4026-8963-72ae9a636ce0?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A8b600967-6761-4026-8963-72ae9a636ce0",
-    "location": "Deerfield, IL · Thousand Oaks, CA",
-    "locations": [
-      "Deerfield, IL",
-      "Thousand Oaks, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "SQL",
-      "PySpark",
-      "Pandas",
-      "scikit-learn",
-      "TensorFlow",
-      "NumPy",
-      "PyTorch",
-      "Databricks",
-      "Git",
-      "transformer-based modeling"
-    ],
-    "posted": "2026-10-19T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:34283a3c-e774-4b36-b50e-9e6c897c23dc",
-    "companyId": "company_e215e7f0632b5dcf7cfe0ddc13e85c35",
-    "company": "ŌURA",
-    "companyDomain": "ouraring.com",
-    "role": "Senior ML Data Scientist - Women’s Health",
-    "applyUrl": "https://www.landed.jobs/jobs/34283a3c-e774-4b36-b50e-9e6c897c23dc?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A34283a3c-e774-4b36-b50e-9e6c897c23dc",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "SQL",
-      "deep learning",
-      "time-series analysis",
-      "signal processing"
-    ],
-    "posted": "2026-10-16T18:01:57.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hardware 50",
-      "$11B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:2ff9584d-0285-4f68-9a89-cd2a3823834a",
-    "companyId": "company_75c37882be783410044902779203e2d6",
-    "company": "Quantium",
-    "companyDomain": "quantium.com",
-    "role": "Senior Data Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/2ff9584d-0285-4f68-9a89-cd2a3823834a?utm_source=github&utm_medium=referral&utm_campaign=github-data-scientist-jobs&utm_content=job%3A2ff9584d-0285-4f68-9a89-cd2a3823834a",
-    "location": "Nashville, TN",
-    "locations": [
-      "Nashville, TN"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "AWS",
-      "Azure"
-    ],
-    "posted": "2026-10-16T16:15:58.000Z",
-    "companyTier": "U",
-    "companyBadges": []
   }
 ]
